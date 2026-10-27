@@ -121,7 +121,7 @@ See [Default Risk Charge](Default-Risk-Charge).
 
 Every run writes `Level`, `Source` and `Message` rows:
 
-- `INFO` lines open and close the run (`K-FRTB-SA 0.1.0-prototype started`,
+- `INFO` lines open and close the run (`K-FRTB-SA 0.2.0-prototype started`,
   `Finished with n error(s) and m warning(s)`);
 - `ERROR` lines name a rejected input row (`In_Delta row 12`) or the reason
   the run stopped;

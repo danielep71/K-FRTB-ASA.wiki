@@ -3,7 +3,7 @@
 <p align="center">
 
 ![Section](https://img.shields.io/badge/Section-Workbook-217346?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Prototype_0.1.0-D93F0B?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Prototype_0.2.0-D93F0B?style=flat-square)
 ![Release](https://img.shields.io/badge/Published_release-none-6E7781?style=flat-square)
 ![Regulatory use](https://img.shields.io/badge/Regulatory_use-not_validated-B60205?style=flat-square)
 

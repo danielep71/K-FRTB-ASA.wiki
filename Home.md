@@ -5,7 +5,7 @@
 **FRTB standardized approach for market risk in Excel VBA**
 
 [![Framework](https://img.shields.io/badge/Framework-Basel_MAR20--MAR23-1f3a5f?style=flat-square)](Regulatory-Basis)
-[![Status](https://img.shields.io/badge/Status-Prototype_0.1.0-D93F0B?style=flat-square)](Open-Items-and-Limitations)
+[![Status](https://img.shields.io/badge/Status-Prototype_0.2.0-D93F0B?style=flat-square)](Open-Items-and-Limitations)
 [![Reconciliation](https://img.shields.io/badge/Reconciliation-LibreOffice_vs_reference-2ea44f?style=flat-square)](Validation-Approach)
 [![Regression](https://img.shields.io/badge/Regression-52_items-2ea44f?style=flat-square)](Test-Catalogue)
 [![Excel evidence](https://img.shields.io/badge/Excel_evidence-pending-6E7781?style=flat-square)](Validation-Approach#-what-is-not-validated)
@@ -35,7 +35,7 @@ no extra VBA reference and no real portfolio data in the repository. The
 macro-enabled workbook is not stored in the repository; it is built from a
 macro-free template and the exported modules.
 
-**Status: prototype 0.1.0.** The VBA runs headless in LibreOffice and
+**Status: prototype 0.2.0.** The VBA runs headless in LibreOffice and
 reproduces every output of an independent Python reference. It does so on a
 synthetic sample portfolio and on a variant with all discretions and invalid
 rows. It has **not yet been compiled or run in desktop Excel**, and no result

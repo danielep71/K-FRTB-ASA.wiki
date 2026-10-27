@@ -5,7 +5,7 @@
 [![Section](https://img.shields.io/badge/Section-Regulation-1f3a5f?style=flat-square)](Home)
 [![Framework](https://img.shields.io/badge/Framework-Basel_MAR20--MAR23-1f3a5f?style=flat-square)](Regulatory-Sources)
 [![Scope](https://img.shields.io/badge/Scope-SBM_%C2%B7_DRC_non--sec_%C2%B7_RRAO-0969da?style=flat-square)](Regulatory-Basis)
-[![Status](https://img.shields.io/badge/Status-Prototype_0.1.0-D93F0B?style=flat-square)](Open-Items-and-Limitations)
+[![Status](https://img.shields.io/badge/Status-Prototype_0.2.0-D93F0B?style=flat-square)](Open-Items-and-Limitations)
 
 </p>
 
@@ -17,7 +17,7 @@ requirements for market and CVA risk, and how its three components combine.
 The formulas are on the pages linked below; the sources and their versions
 are on [Regulatory Sources](Regulatory-Sources).
 
-**Status at prototype 0.1.0:** SBM for five risk classes, DRC for
+**Status at prototype 0.2.0:** SBM for five risk classes, DRC for
 non-securitizations and RRAO are implemented; the workbook has not yet run in
 desktop Excel. See [Regulatory Basis](Regulatory-Basis).
 
