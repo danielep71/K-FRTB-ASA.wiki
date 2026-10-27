@@ -48,7 +48,7 @@ component is never silently counted as zero.
 
 ### 🧱 Boundaries of the inputs
 
-- **Sensitivities and CVRs are inputs.** They must follow MAR21.18–MAR21.26;
+- **Sensitivities and CVRs are inputs.** They must follow MAR21.19–MAR21.26;
   the workbook does not price instruments (see
   [Sensitivities-Based Method](Sensitivities-Based-Method#-sensitivities)).
 - **The perimeter is the user's.** The trading book boundary (RBC25) and the

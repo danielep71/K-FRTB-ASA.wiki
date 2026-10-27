@@ -39,7 +39,7 @@ its run note. Read `Log` before the figures:
 | Symptom | Cause | Fix |
 | --- | --- | --- |
 | A risk class or a bucket is missing | Its rows were rejected | Read the `ERROR` lines for that sheet on `Log` |
-| Two rows count as one | They have the same risk factor and were netted (MAR21.4(1)) | Intended; check `RiskFactors` on `Out_Buckets` |
+| Two rows count as one | They have the same risk factor and were netted (MAR21.4(2)) | Intended; check `RiskFactors` on `Out_Buckets` |
 | A sensitivity seems ignored | The data ended earlier: a row with blank `ID` and second column stops the reading | Remove blank rows inside the data |
 | Figures shifted after editing the sheet | A column was inserted, deleted or moved: the engine reads by position | Restore the template layout ([Inputs](Inputs)) |
 | A discretion seems to have no effect | The value is not read as `TRUE` (a typo falls back to `FALSE` without a warning) | Enter `TRUE` ([Inputs](Inputs#-control)) |

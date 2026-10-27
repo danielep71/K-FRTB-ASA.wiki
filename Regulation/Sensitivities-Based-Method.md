@@ -55,8 +55,8 @@ The regulatory vertices are on `P_General`:
 | --- | --- | --- |
 | GIRR tenors | 0.25, 0.5, 1, 2, 3, 5, 10, 15, 20, 30 | MAR21.8(1) |
 | CSR tenors | 0.5, 1, 3, 5, 10 | MAR21.9(1) |
-| Commodity tenors | 0, 0.25, 0.5, 1, 2, 3, 5, 10, 15, 20, 30 | MAR21.12(1) |
-| Vega option maturities (and GIRR underlying maturities) | 0.5, 1, 3, 5, 10 | MAR21.8(2) |
+| Commodity tenors | 0, 0.25, 0.5, 1, 2, 3, 5, 10, 15, 20, 30 | MAR21.13(1) |
+| Vega option maturities (and GIRR underlying maturities) | 0.5, 1, 3, 5, 10 | MAR21.8(4) |
 
 A tenor or maturity that is not a regulatory vertex is rejected, with the
 row named on `Log`. The workbook does not interpolate onto the grid: that is
@@ -67,7 +67,7 @@ part of producing the sensitivity.
 ## 📏 Sensitivities
 
 The workbook does not compute sensitivities: they are inputs, in the
-reporting currency, and must follow MAR21.18–MAR21.26. Examples:
+reporting currency, and must follow MAR21.19–MAR21.26. Examples:
 
 | Input | Definition |
 | --- | --- |
@@ -76,7 +76,7 @@ reporting currency, and must follow MAR21.18–MAR21.26. Examples:
 | Vega | Vega times implied volatility (MAR21.25) |
 | Curvature | CVR+ and CVR− per risk factor, net across instruments (MAR21.5(2)) |
 
-Rows with the same risk factor are **netted first** (MAR21.4(1)), so two
+Rows with the same risk factor are **netted first** (MAR21.4(2)), so two
 rows on the same curve and tenor count as one sensitivity.
 
 ---

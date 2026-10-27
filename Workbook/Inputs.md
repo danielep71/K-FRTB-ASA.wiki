@@ -27,7 +27,7 @@ parameter sheets and the rules every value must meet. Every amount is in the
 | Codes | Compared trimmed and in upper case: `girr` reads as `GIRR` |
 | Buckets | Numbered risk classes take integers (`8`; `8.6` is rejected, not rounded); GIRR and FX take a three-letter currency code |
 | Invalid rows | Skipped and listed on `Log` with the sheet, the row and the reason. A rejected row is never counted as zero |
-| Netting | Rows with the same risk factor are netted before weighting (MAR21.4(1)) |
+| Netting | Rows with the same risk factor are netted before weighting (MAR21.4(2)) |
 | Row order | Results do not depend on the order of the rows |
 
 ### 🔢 Numbers and numeric text
@@ -75,7 +75,7 @@ values after editing. See [Regulatory Basis](Regulatory-Basis#-discretions).
 | F | `Qualifier` | GIRR: curve name; CSR_NS and EQ: issuer or index; COM: commodity; FX: ignored (the bucket is the currency) |
 | G | `SubType` | GIRR: `YIELD` (default), `INFLATION` or `XCCY`; CSR_NS: `BOND` (default) or `CDS`; EQ: `SPOT` (default) or `REPO`; COM: delivery location |
 | H | `Tenor` | GIRR yield 0.25–30y; CSR 0.5, 1, 3, 5, 10y; COM 0–30y; blank or ignored for GIRR inflation and cross-currency basis, EQ and FX |
-| I | `Sensitivity` | Delta sensitivity as defined in MAR21.18–MAR21.26 |
+| I | `Sensitivity` | Delta sensitivity as defined in MAR21.19–MAR21.26 |
 | J | `Comment` | Free text |
 
 A tenor must be a regulatory vertex of `P_General`; a qualifier is required
