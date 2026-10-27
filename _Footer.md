@@ -1,0 +1,1 @@
+📈 **K-FRTB-SA** · ⚖️ Basel MAR20–MAR23 · 🧪 Prototype 0.1.0: reconciled with an independent reference in LibreOffice; Excel evidence pending; not validated for regulatory use · 🧮 No real portfolio data · [Repository](https://github.com/danielep71/K-FRTB-SA) · [Validation Approach](Validation-Approach) · [Open Items](Open-Items-and-Limitations)
