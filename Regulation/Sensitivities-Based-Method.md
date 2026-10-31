@@ -74,7 +74,7 @@ reporting currency, and must follow MAR21.19–MAR21.26. Examples:
 | GIRR delta | Change in present value for a 1 bp shift of the curve at the tenor, divided by 0.0001 |
 | Equity delta | Change in present value for a 1% relative shift of the spot price, divided by 0.01 |
 | Vega | Vega times implied volatility (MAR21.25) |
-| Curvature | CVR+ and CVR− per risk factor, net across instruments (MAR21.5(2)) |
+| Curvature | CVR+ and CVR− per risk factor, net across instruments, positive for a loss (MAR21.5) |
 
 Rows with the same risk factor are **netted first** (MAR21.4(2)), so two
 rows on the same curve and tenor count as one sensitivity.
@@ -184,8 +184,13 @@ correlation for commodity. For other-sector buckets,
 `K_b = max(sum max(CVR+, 0), sum max(CVR−, 0))`.
 
 The curvature risk weights of MAR21.98–MAR21.99 are not used: the CVRs are
-computed by the bank and already contain the shock. The one exception is the
-optional FX divisor of 1.5 ([Regulatory Basis](Regulatory-Basis#-discretions)).
+computed by the bank and already contain the shock, sized as the
+[curvature input contract](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#curvature-input-contract-mar215-mar2198-mar2199)
+states (FX and equity: a relative shift equal to the delta risk weight;
+GIRR, CSR and commodity: a parallel shift by the bucket's highest delta risk
+weight). The workbook takes no position on whether the √2 discretions reduce
+the curvature shock. The one exception is the optional FX divisor of 1.5
+([Regulatory Basis](Regulatory-Basis#-discretions)).
 
 ---
 
@@ -204,8 +209,9 @@ for three scenarios (MAR21.6):
 
 For each scenario, the delta, vega and curvature charges of every risk class
 are added. The SBM capital is the **largest** of the three totals (MAR21.7).
-`Results` and `Out_Summary` show all three totals and the binding scenario;
-ties resolve in the order low, medium, high.
+`Results` and `Out_Summary` show all three totals and the binding scenario.
+Ties resolve in the order low, medium, high, a reporting convention since
+the capital is the same; `Results` notes a tie.
 
 > [!NOTE]
 > A higher correlation does not always mean a higher charge. Where long and

@@ -35,16 +35,18 @@ the work goes next. The issue tracker is authoritative for current progress.
 
 ---
 
-## 🔎 Open interpretations (#29)
+## 🔎 Interpretations decided (#29)
 
-| # | Topic | Current reading |
+Decided on October 27, 2026 and implemented on the milestone 3 branch.
+
+| # | Topic | Reading |
 | --- | --- | --- |
-| 1 | GIRR √2 discretion | Yield-curve tenor weights only, not the inflation and cross-currency basis weights |
-| 2 | Covered bonds | The optional 1.5% for AA- or better is not modeled; bucket 8 uses 2.5% |
-| 3 | FX curvature divisor | Applied to all FX CVRs when switched on |
-| 4 | DRC obligor attributes | First position wins; blank maturity is one year; cash equity entered as 0.25 or 1 |
-| 5 | Scenario ties | Low, medium, high |
-| 6 | Curvature risk weights | Not used; the bank's CVRs carry the shock |
+| 1 | GIRR √2 discretion | Tenor, inflation and cross-currency basis weights (#136) |
+| 2 | Covered bonds | The optional 1.5% for AA- or better is not modeled; bucket 8 uses 2.5%, and a `P_CSR` override applies to the whole bucket (#140) |
+| 3 | FX curvature divisor | Only options not referencing the reporting currency; all FX with `FX_CURVATURE_DIVISOR_ALL`, which needs supervisory approval (#144) |
+| 4 | DRC obligor attributes | A split obligor is rejected, the worst credit quality applies (#142); cash equity 0.25 or at least 1 (#134) |
+| 5 | Scenario ties | Low, medium, high, as a reporting convention, noted on `Results` (#138) |
+| 6 | Curvature risk weights | Not used; the bank's CVRs follow the documented shock contract (#140) |
 
 Details on [Regulatory Basis](Regulatory-Basis#-interpretations-still-open).
 
@@ -58,7 +60,7 @@ Details on [Regulatory Basis](Regulatory-Basis#-interpretations-still-open).
 | [#28](https://github.com/danielep71/K-FRTB-SA/issues/28) | Excel host build, compile, execution and evidence |
 | [#30](https://github.com/danielep71/K-FRTB-SA/issues/30) | The Excel round trip of the template and modules |
 | [#32](https://github.com/danielep71/K-FRTB-SA/issues/32) | Prototype evaluation and evidence closeout |
-| [#29](https://github.com/danielep71/K-FRTB-SA/issues/29) | The open interpretations above |
+| [#29](https://github.com/danielep71/K-FRTB-SA/issues/29) | The interpretations above: decided and implemented; the issue stays open for its remaining criteria |
 
 The states of these issues change; the
 [issue list](https://github.com/danielep71/K-FRTB-SA/issues) is current.

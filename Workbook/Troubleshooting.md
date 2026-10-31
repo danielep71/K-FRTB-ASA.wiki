@@ -29,8 +29,8 @@ its run note. Read `Log` before the figures:
 - an `ERROR` naming an input row means the row was **skipped**: its
   sensitivity or position is not in any figure;
 - an `ERROR` from `RunFRTB` means the run **stopped**: no capital is shown;
-- a `WARN` means a value was used with an assumption (the first position of
-  an obligor, the first copy of a duplicate key).
+- a `WARN` means a value was used with an assumption (the worst credit
+  quality of an obligor, the first copy of a duplicate key).
 
 ---
 
@@ -46,7 +46,9 @@ its run note. Read `Log` before the figures:
 | An FX row is rejected | Its bucket is the reporting currency | FX risk is against the reporting currency: remove it |
 | A CSR or equity bucket gives `K_b = sum abs(WS)` | It is an other-sector bucket (CSR 16, equity 11) | Intended (MAR21.56, MAR21.79) |
 | `ALT_SB` on `Out_Buckets` | The cross-bucket radicand was negative | Intended (MAR21.4(5)(b)) |
-| A DRC obligor has the wrong bucket or rating | The first position sets them; later differences are warnings | Make the positions of an obligor consistent |
+| A DRC obligor is missing from `Out_DRC` | Its positions name different buckets, so all of them were rejected | Give the obligor one bucket |
+| A DRC obligor has a worse rating than expected | Its positions differ in credit quality; the worst applies, with a warning | Make the positions of an obligor consistent |
+| Curvature rows rejected for `RefReportingCcy` | The workbook predates #144: its comments sit in the new flag column | Insert the column or rebuild the workbook ([Inputs](Inputs#-in_curvature)) |
 | Regression test shows FAIL | The inputs, parameters or settings differ from the sample | Run `LoadSampleData`, `ResetParameters`, then **Run FRTB-SA** and the test |
 
 ---

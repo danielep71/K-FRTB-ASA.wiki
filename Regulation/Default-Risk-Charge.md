@@ -76,8 +76,9 @@ w = min( max(M, 0.25), 1 ) / 1
 
 `M` is the maturity in years; three months is the floor and one year the
 capital horizon (`MIN_MATURITY` and `MAX_MATURITY` on `P_DRC`). A blank
-maturity is read as one year. Cash equity has no maturity: enter 0.25 or 1
-([open interpretation 4](Regulatory-Basis#-interpretations-still-open)).
+maturity is read as one year. Cash equity (`EQUITY`) takes three months or
+at least one year (MAR22.16 and its FAQ); any other maturity rejects the row
+([interpretation 4](Regulatory-Basis#-interpretations-still-open)).
 
 ## 3️⃣ Netting per obligor (MAR22.19)
 
@@ -95,9 +96,11 @@ for rank = 1 (most junior) to 4 (most senior):
 net short = what is left in the pool
 ```
 
-The obligor's bucket and credit quality come from its first position; a
-different value on a later position is logged as a warning
-([open interpretation 4](Regulatory-Basis#-interpretations-still-open)).
+All positions of an obligor must name the same bucket (MAR22.22): an
+obligor split across buckets is logged as an error and skipped with all its
+positions. When the credit qualities differ, the worst one, with the highest
+risk weight, applies with a warning (MAR22.24;
+[interpretation 4](Regulatory-Basis#-interpretations-still-open)).
 
 <a id="-buckets-and-risk-weights"></a>
 

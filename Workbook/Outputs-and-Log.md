@@ -27,6 +27,7 @@ The page to read first.
 | Capital table | One row per risk class and component (`GIRR` `DELTA`, `GIRR` `VEGA`, `GIRR` `CURVATURE`, … `FX` `CURVATURE`), with the columns **Low**, **Medium** and **High**; then an **SBM total** row. The binding scenario's total is in red |
 | Capital requirement | **Binding correlation scenario**, **SBM capital (max over scenarios)**, **DRC (non-securitization)**, **Residual risk add-on**, **Total capital requirement** |
 | Run note | `Last run <date time> - <n> error(s), <m> warning(s) on Log`, highlighted when there are errors |
+| Tie note | Only when two or three scenarios give the same SBM total: `Scenario tie (<scenarios>): same SBM total, <scenario> reported; ties resolve in the order low, medium, high` |
 
 After a failed run, the table area shows `Run failed (see the Log sheet):
 <reason>` instead. Before any run, or after **Clear outputs**, it shows
@@ -97,8 +98,8 @@ Two tables side by side.
 | Column | Caption | Content |
 | --- | --- | --- |
 | `Obligor` | Obligor | As entered |
-| `Bucket` | Bucket | `CORP`, `SOV` or `LGM`, from the first position |
-| `CreditQuality` | Credit quality | From the first position |
+| `Bucket` | Bucket | `CORP`, `SOV` or `LGM`, shared by all the obligor's positions |
+| `CreditQuality` | Credit quality | The worst credit quality among the obligor's positions |
 | `RW` | RW | Risk weight of the credit quality |
 | `NetLong` | Net long | Scaled JTD left long after netting |
 | `NetShort` | Net short | Scaled JTD left short after netting, as a positive amount |
@@ -142,16 +143,18 @@ Every run writes `Level`, `Source` and `Message` rows:
 | `Vega sensitivity is not numeric`, `Option or underlying maturity is not numeric`, `Option maturity … is not a regulatory vertex`, `GIRR underlying maturity … is not a regulatory vertex` | `In_Vega` | 0.5, 1, 3, 5 or 10 years |
 | `Qualifier (issuer or commodity) is required; row skipped` | `In_Vega`, `In_Curvature` | Enter the issuer or commodity |
 | `CVR up and CVR down must both be numeric; row skipped` | `In_Curvature` | Both CVRs |
+| `RefReportingCcy must be TRUE, FALSE or blank; row skipped` | `In_Curvature` | `TRUE`, `FALSE` or blank; in a workbook built before #144, the comment may sit in this column |
 | `Obligor is required`, `Invalid DRC bucket '…'`, `Unknown seniority '…'`, `Unknown credit quality '…'` | `In_DRC` | See [Inputs](Inputs#-in_drc) |
 | `Notional and market value must be numeric`, `Maturity is not numeric`, `LGD override is not numeric` | `In_DRC` | Numeric cells |
+| `Cash equity maturity must be three months or at least one year (MAR22.16); row skipped` | `In_DRC` | 0.25, at least 1, or blank for one year |
+| `Obligor … has positions in several buckets (MAR22.22); its positions are skipped` | `In_DRC` | Give all positions of the obligor the same bucket |
 | `Unknown RRAO category '…'`, `Gross notional is not numeric`, `Gross notional must be non-negative` | `In_RRAO` | `EXOTIC` or `OTHER`; a non-negative amount |
 
 ### Warnings (the value is used)
 
 | Message | Meaning |
 | --- | --- |
-| `Obligor … has positions in several buckets; … is used` | The bucket of the first position is used |
-| `Obligor … has several credit qualities; … is used` | The credit quality of the first position is used |
+| `Obligor … has several credit qualities; the worst, …, is used` | The credit quality with the highest risk weight is used (MAR22.24) |
 | `Duplicate key ignored in [TAG]: …` | The first value of the key is kept |
 
 ### Errors that stop the run

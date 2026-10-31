@@ -54,9 +54,10 @@ The `[SETTINGS]` table:
 | Code | Default | Allowed | Effect | Reference |
 | --- | --- | --- | --- | --- |
 | `REPORTING_CCY` | `EUR` | A currency code (read as entered, in upper case; not validated) | Currency of every amount; FX sensitivities are against it, and an FX row in this currency is rejected | MAR21.14 |
-| `GIRR_SPECIFIED_CCY_DISCRETION` | `FALSE` | `TRUE` / `FALSE` | GIRR yield-curve risk weights divided by √2 for the specified currencies and the reporting currency | MAR21.44 |
+| `GIRR_SPECIFIED_CCY_DISCRETION` | `FALSE` | `TRUE` / `FALSE` | GIRR delta risk weights (tenor, inflation and cross-currency basis) divided by √2 for the specified currencies and the reporting currency | MAR21.44 |
 | `FX_SPECIFIED_PAIR_DISCRETION` | `FALSE` | `TRUE` / `FALSE` | FX risk weight divided by √2 for the specified pairs and their first-order crosses | MAR21.88 |
-| `FX_CURVATURE_DIVISOR` | `FALSE` | `TRUE` / `FALSE` | All FX CVRs divided by 1.5; needs supervisory approval for all FX instruments | MAR21.98 |
+| `FX_CURVATURE_DIVISOR` | `FALSE` | `TRUE` / `FALSE` | FX CVRs divided by 1.5 for options that do not reference the reporting currency (`RefReportingCcy` not `TRUE` on `In_Curvature`) | MAR21.98 |
+| `FX_CURVATURE_DIVISOR_ALL` | `FALSE` | `TRUE` / `FALSE` | All FX CVRs divided by 1.5: the alternative that needs supervisory approval and curvature sensitivities for all currencies, including the reporting currency; it overrides `FX_CURVATURE_DIVISOR` | MAR21.98 |
 
 A missing setting takes its default. The switches read `TRUE`, `YES`, `Y`,
 `1` or `-1` as on and `FALSE`, `NO`, `N` or `0` as off; a blank cell or any
@@ -104,12 +105,22 @@ except for FX. See [Sensitivities-Based Method](Sensitivities-Based-Method#-risk
 | E | `Bucket` | As for delta |
 | F | `Qualifier` | CSR_NS and EQ: issuer; COM: commodity. Ignored for GIRR (one risk factor per currency) and FX |
 | G | `SubType` | Ignored: bond and CDS curves, and delivery locations, form one risk factor |
-| H | `CVR_Up` | CVR for the upward shock, net across instruments |
-| I | `CVR_Down` | CVR for the downward shock, net across instruments |
-| J | `Comment` | Free text |
+| H | `CVR_Up` | CVR for the upward shock, net across instruments; positive for a loss |
+| I | `CVR_Down` | CVR for the downward shock, net across instruments; positive for a loss |
+| J | `RefReportingCcy` | FX: `TRUE` for options that reference the reporting currency; blank or `FALSE` otherwise. Any other value rejects the row |
+| K | `Comment` | Free text |
 
-Both CVRs are required. With `FX_CURVATURE_DIVISOR`, FX CVRs are divided by
-1.5 when read.
+Both CVRs are required, entered before any FX divisor. With
+`FX_CURVATURE_DIVISOR`, the FX rows whose `RefReportingCcy` is not `TRUE` are
+divided by 1.5 when read; with `FX_CURVATURE_DIVISOR_ALL`, every FX row is.
+For FX, use up to two rows per currency, one for each kind of option; they
+are netted after the divisor. The shocks the CVRs must follow are in the
+[curvature input contract](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#curvature-input-contract-mar215-mar2198-mar2199).
+
+> [!IMPORTANT]
+> `RefReportingCcy` moved `Comment` from column J to column K (#144). In a
+> workbook built earlier, insert the column or rebuild the workbook:
+> otherwise its comments are rejected as invalid flags.
 
 ## 💳 In_DRC
 
@@ -122,12 +133,14 @@ Both CVRs are required. With `FX_CURVATURE_DIVISOR`, FX CVRs are divided by
 | G | `Seniority` | `EQUITY`, `NON_SENIOR`, `SENIOR`, `COVERED` |
 | H | `Notional` | Signed: negative for a short |
 | I | `MarketValue` | Signed: negative for a short |
-| J | `Maturity` | Years; blank is one year; floored at 0.25 and capped at 1 in the scaling |
+| J | `Maturity` | Years; blank is one year; floored at 0.25 and capped at 1 in the scaling. `EQUITY` rows: 0.25 or at least 1 only |
 | K | `LGD` | Optional override of the seniority LGD |
 | L | `Comment` | Free text |
 
-An obligor's bucket and credit quality come from its first position; a
-different value later is a warning. See [Default Risk Charge](Default-Risk-Charge).
+All positions of an obligor must name the same bucket: an obligor split
+across buckets is rejected with all its positions. When its credit qualities
+differ, the worst one applies, with a warning. See
+[Default Risk Charge](Default-Risk-Charge).
 
 ## 🧩 In_RRAO
 

@@ -63,34 +63,38 @@ component is never silently counted as zero.
 
 ## 🎛️ Discretions
 
-Three settings on `Control` switch national or bank discretions on. All are
+Four settings on `Control` switch national or bank discretions on. All are
 `FALSE` by default.
 
 | Setting | Effect | Reference |
 | --- | --- | --- |
-| `GIRR_SPECIFIED_CCY_DISCRETION` | GIRR yield-curve risk weights divided by √2 for EUR, USD, GBP, AUD, JPY, SEK, CAD and the reporting currency | MAR21.44 |
+| `GIRR_SPECIFIED_CCY_DISCRETION` | GIRR delta risk weights (tenor, inflation and cross-currency basis) divided by √2 for EUR, USD, GBP, AUD, JPY, SEK, CAD and the reporting currency | MAR21.44 |
 | `FX_SPECIFIED_PAIR_DISCRETION` | FX risk weight divided by √2 for the specified currency pairs and their first-order crosses | MAR21.88 |
-| `FX_CURVATURE_DIVISOR` | All FX CVRs divided by 1.5 | MAR21.98 |
+| `FX_CURVATURE_DIVISOR` | FX CVRs of options that do not reference the reporting currency divided by 1.5 | MAR21.98 |
+| `FX_CURVATURE_DIVISOR_ALL` | All FX CVRs divided by 1.5 | MAR21.98 |
 
-The FX curvature divisor applies to **all** FX CVRs. MAR21.98 applies it to
-options not referencing the reporting currency, and to all FX instruments
-only with supervisory approval: switch it on only if that approval applies.
+`FX_CURVATURE_DIVISOR` relies on the `RefReportingCcy` flag of `In_Curvature`.
+`FX_CURVATURE_DIVISOR_ALL` is the MAR21.98 alternative that needs
+supervisory approval and curvature sensitivities for all currencies: switch
+it on only if that approval applies.
 
 ---
 
-## 🔎 Interpretations still open
+<a id="-interpretations-still-open"></a>
 
-The methodology lists six readings that still need a decision (#29). Until
-then they are limits of the prototype:
+## 🔎 Interpretations decided
 
-| # | Topic | Current reading |
-| --- | --- | --- |
-| 1 | Scope of the GIRR √2 discretion | Applied to the yield-curve tenor risk weights only; the literal text of MAR21.44 can also include the inflation and cross-currency basis weights |
-| 2 | Covered bonds | The 1.5% risk weight for covered bonds rated AA- or better (MAR21.53 fn 17, bank's discretion) is not modeled: bucket 8 uses 2.5%; override it on `P_CSR` |
-| 3 | FX curvature divisor | Divides all FX CVRs (see above) |
-| 4 | DRC obligor attributes | Bucket and credit quality come from the obligor's first position; differing values are logged as warnings. A blank maturity is one year; cash equity must be entered as 0.25 or 1 |
-| 5 | Ties between scenarios | Resolved in the order low, medium, high |
-| 6 | Curvature risk weights | Not used: CVRs are inputs computed by the bank, which also decides whether the √2 division applies to the GIRR curvature shock (MAR21.99 does not say) |
+The owner decided the six readings of the methodology on October 27, 2026
+(#29). Each is implemented with tests on the milestone 3 branch:
+
+| # | Topic | Decision | Issue |
+| --- | --- | --- | --- |
+| 1 | Scope of the GIRR √2 discretion | The literal reading of MAR21.44: the tenor, inflation and cross-currency basis weights are all divided | #136 |
+| 2 | Covered bonds | The 1.5% risk weight for covered bonds rated AA- or better (MAR21.53 fn 17, bank's discretion) is not modeled: bucket 8 uses 2.5%. A `P_CSR` override applies to the whole bucket, so it suits only a book rated AA- or better throughout | #140 |
+| 3 | FX curvature divisor | Options not referencing the reporting currency, flagged per row; all FX instruments only with `FX_CURVATURE_DIVISOR_ALL` (see above) | #144 |
+| 4 | DRC obligor attributes | An obligor split across buckets is rejected; differing credit qualities take the worst, with a warning. A blank maturity is one year; cash equity takes 0.25 or at least 1 | #142, #134 |
+| 5 | Ties between scenarios | Resolved in the order low, medium, high, as a reporting convention; `Results` notes a tie | #138 |
+| 6 | Curvature risk weights | Not used: CVRs are bank inputs under a documented shock contract; the workbook takes no position on √2 for curvature shocks | #140 |
 
 ---
 
@@ -104,7 +108,7 @@ separates four kinds of evidence. They establish different things:
 | Static checks | VBA lint, template freshness, parameter spot check | The source is well formed; the parameters equal an independently typed list of the BIS values | That the code runs in Excel |
 | Runtime execution | Headless LibreOffice runs of the VBA | The VBA executes and logs invalid rows | Excel behavior: LibreOffice's VBA support is not Excel's |
 | Independent numerical comparison | A Python reference written separately from the VBA; hand-calculated cases | Two implementations agree on every output | That their shared reading of MAR21–MAR23 is right |
-| Methodology review | The BIS check of 2026-10-17 | The parameters and rules match the BIS text as transcribed | Resolution of the open interpretations; independent validation |
+| Methodology review | The BIS check of 2026-10-17 | The parameters and rules match the BIS text as transcribed | Independent review of the interpretation decisions (#29); independent validation |
 
 **No result is validated for regulatory use.** The reference and the VBA
 share the same reading of the regulation, so their agreement does not prove

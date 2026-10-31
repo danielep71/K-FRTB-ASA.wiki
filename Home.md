@@ -81,7 +81,7 @@ How to build, run and check the workbook, and how the repository is organized.
 | 🧪 [Test Catalogue](Test-Catalogue) | The automated checks, the hand-calculated tests and the 52-item regression |
 | ✅ [Validation Approach](Validation-Approach) | Evidence classes, what is validated, what is not, and the Excel evidence record |
 | 🛠️ [Troubleshooting](Troubleshooting) | Log messages, runs that stop, macros and build problems |
-| 🚧 [Open Items and Limitations](Open-Items-and-Limitations) | Prototype limits, open interpretations and the roadmap |
+| 🚧 [Open Items and Limitations](Open-Items-and-Limitations) | Prototype limits, the interpretation decisions and the roadmap |
 
 ---
 
@@ -90,7 +90,7 @@ How to build, run and check the workbook, and how the repository is organized.
 | Document | Purpose |
 | --- | --- |
 | [README](https://github.com/danielep71/K-FRTB-SA/blob/main/README.md) | Overview, status, quick start, workbook and validation summary |
-| [Methodology](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md) | Formulas, parameters, BIS check and open interpretations |
+| [Methodology](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md) | Formulas, parameters, BIS check and interpretation decisions |
 | [Workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md) | Source of truth, build, update, sheets, running and the round trip |
 | [Validation](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/validation.md) | Automated checks and what is not validated |
 | [Excel evidence](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/EXCEL_EVIDENCE.md) | The Excel evidence record and its validator |

@@ -46,9 +46,10 @@ vertices are on `P_General` (see
 | RW | 1.7% | 1.7% | 1.6% | 1.3% | 1.2% | 1.1% | 1.1% | 1.1% | 1.1% | 1.1% |
 
 Inflation and cross-currency basis risk factors: 1.6%. With
-`GIRR_SPECIFIED_CCY_DISCRETION`, the yield-curve weights are divided by √2
-for EUR, USD, GBP, AUD, JPY, SEK, CAD and the reporting currency (MAR21.44;
-the scope is an [open interpretation](Regulatory-Basis#-interpretations-still-open)).
+`GIRR_SPECIFIED_CCY_DISCRETION`, all these weights, tenor, inflation and
+cross-currency basis, are divided by √2 for EUR, USD, GBP, AUD, JPY, SEK, CAD
+and the reporting currency (MAR21.44;
+[decided interpretation 1](Regulatory-Basis#-interpretations-still-open)).
 
 ### Correlations
 
@@ -88,7 +89,9 @@ the scope is an [open interpretation](Regulatory-Basis#-interpretations-still-op
 | 18 | HY indices | HY | 5.0% |
 
 Bucket 8 uses 2.5%: the optional 1.5% for covered bonds rated AA- or better
-(MAR21.53 fn 17) is not modeled. Override it on `P_CSR` to apply it.
+(MAR21.53 fn 17) is not modeled. An override on `P_CSR` changes every
+covered bond in the bucket, whatever its rating: use it only when all of
+them are rated AA- or better.
 
 ### Correlations
 
@@ -191,7 +194,7 @@ Within a bucket, the correlation is the commodity correlation of the bucket
 | Risk weight | 15% | MAR21.87 |
 | Cross-bucket correlation | 60% | MAR21.89 |
 | Divisor for specified pairs | √2 | MAR21.88 |
-| Curvature divisor | 1.5 | MAR21.98 |
+| Curvature divisor (options not referencing the reporting currency; all FX with supervisory approval) | 1.5 | MAR21.98 |
 
 Each currency other than the reporting currency is a bucket with one risk
 factor; an FX row whose bucket is the reporting currency is rejected. The
