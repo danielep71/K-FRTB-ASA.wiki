@@ -62,7 +62,8 @@ The `[SETTINGS]` table:
 A missing setting takes its default. The switches read `TRUE`, `YES`, `Y`,
 `1` or `-1` as on and `FALSE`, `NO`, `N` or `0` as off; a blank cell or any
 other value leaves the default (`FALSE`), **without a warning**: check the
-values after editing. See [Regulatory Basis](Regulatory-Basis#-discretions).
+values after editing. The `RefReportingCcy` flag on `In_Curvature` is
+stricter (see below). See [Regulatory Basis](Regulatory-Basis#-discretions).
 
 ---
 
@@ -107,7 +108,7 @@ except for FX. See [Sensitivities-Based Method](Sensitivities-Based-Method#-risk
 | G | `SubType` | Ignored: bond and CDS curves, and delivery locations, form one risk factor |
 | H | `CVR_Up` | CVR for the upward shock, net across instruments; positive for a loss |
 | I | `CVR_Down` | CVR for the downward shock, net across instruments; positive for a loss |
-| J | `RefReportingCcy` | FX: `TRUE` for options that reference the reporting currency; blank or `FALSE` otherwise. Any other value rejects the row |
+| J | `RefReportingCcy` | FX: `TRUE` for options that reference the reporting currency; blank or `FALSE` otherwise, as a Boolean cell or as text in any case. Any other value rejects the row, including `YES`, `NO`, `Y`, `N`, `1` and `0` (#176, on the milestone 3 branch `release/v0.3.0`; main still accepts the aliases until its next integration) |
 | K | `Comment` | Free text |
 
 Both CVRs are required, entered before any FX divisor. With
@@ -120,7 +121,8 @@ are netted after the divisor. The shocks the CVRs must follow are in the
 > [!IMPORTANT]
 > `RefReportingCcy` moved `Comment` from column J to column K (#144). In a
 > workbook built earlier, insert the column or rebuild the workbook:
-> otherwise its comments are rejected as invalid flags.
+> otherwise its comments are rejected as invalid flags, unless a comment
+> reads exactly `TRUE` or `FALSE`.
 
 ## 💳 In_DRC
 

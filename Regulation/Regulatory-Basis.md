@@ -84,7 +84,7 @@ it on only if that approval applies.
 
 ## 🔎 Interpretations decided
 
-The owner decided the six readings of the methodology on October 27, 2026
+I decided the six readings of the methodology on October 27, 2026
 (#29). Each is implemented with tests on the milestone 3 branch:
 
 | # | Topic | Decision | Issue |

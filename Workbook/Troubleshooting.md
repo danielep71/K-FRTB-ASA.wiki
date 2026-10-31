@@ -48,7 +48,7 @@ its run note. Read `Log` before the figures:
 | `ALT_SB` on `Out_Buckets` | The cross-bucket radicand was negative | Intended (MAR21.4(5)(b)) |
 | A DRC obligor is missing from `Out_DRC` | Its positions name different buckets, so all of them were rejected | Give the obligor one bucket |
 | A DRC obligor has a worse rating than expected | Its positions differ in credit quality; the worst applies, with a warning | Make the positions of an obligor consistent |
-| Curvature rows rejected for `RefReportingCcy` | The workbook predates #144: its comments sit in the new flag column | Insert the column or rebuild the workbook ([Inputs](Inputs#-in_curvature)) |
+| Curvature rows rejected for `RefReportingCcy` | The flag holds an alias such as `YES`, `Y` or `1`, which #176 (milestone 3 branch) no longer accepts; or the workbook predates #144 and its comments sit in the new flag column | Enter `TRUE`, `FALSE` or leave it blank; for an old workbook, insert the column or rebuild it ([Inputs](Inputs#-in_curvature)) |
 | Regression test shows FAIL | The inputs, parameters or settings differ from the sample | Run `LoadSampleData`, `ResetParameters`, then **Run FRTB-SA** and the test |
 
 ---

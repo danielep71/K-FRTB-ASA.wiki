@@ -143,7 +143,7 @@ Every run writes `Level`, `Source` and `Message` rows:
 | `Vega sensitivity is not numeric`, `Option or underlying maturity is not numeric`, `Option maturity … is not a regulatory vertex`, `GIRR underlying maturity … is not a regulatory vertex` | `In_Vega` | 0.5, 1, 3, 5 or 10 years |
 | `Qualifier (issuer or commodity) is required; row skipped` | `In_Vega`, `In_Curvature` | Enter the issuer or commodity |
 | `CVR up and CVR down must both be numeric; row skipped` | `In_Curvature` | Both CVRs |
-| `RefReportingCcy must be TRUE, FALSE or blank; row skipped` | `In_Curvature` | `TRUE`, `FALSE` or blank; in a workbook built before #144, the comment may sit in this column |
+| `RefReportingCcy must be TRUE, FALSE or blank; row skipped` | `In_Curvature` | `TRUE`, `FALSE` or blank; aliases such as `YES` or `1` are rejected from #176, on the milestone 3 branch. In a workbook built before #144, the comment may sit in this column |
 | `Obligor is required`, `Invalid DRC bucket '…'`, `Unknown seniority '…'`, `Unknown credit quality '…'` | `In_DRC` | See [Inputs](Inputs#-in_drc) |
 | `Notional and market value must be numeric`, `Maturity is not numeric`, `LGD override is not numeric` | `In_DRC` | Numeric cells |
 | `Cash equity maturity must be three months or at least one year (MAR22.16); row skipped` | `In_DRC` | 0.25, at least 1, or blank for one year |

@@ -40,7 +40,7 @@ From the [source and validation policy](https://github.com/danielep71/K-FRTB-SA/
 | **Static** | VBA lint; template freshness; parameter spot check against `tests/regulatory_defaults.py` | Well-formed source; parameters equal an independently typed list of the BIS values | Compilation or behavior in Excel |
 | **Runtime (LibreOffice)** | The VBA executed headless in LibreOffice Calc with VBA support | The modules run; invalid rows are logged; failures clear the outputs | Excel behavior |
 | **Independent numerical comparison** | A Python reference written separately from the VBA, and hand-calculated cases | The VBA reproduces every output of the reference on the sample, the variant and empty inputs | That the shared reading of MAR21–MAR23 is right |
-| **Methodology review** | The BIS check of 2026-10-17 | The parameters and rules match the BIS text as transcribed | The interpretation decisions of #29, taken by the owner, not reviewed independently; a review independent of the implementer |
+| **Methodology review** | The BIS check of 2026-10-17 | The parameters and rules match the BIS text as transcribed | The interpretation decisions of #29, which are mine, not reviewed independently; a review independent of the implementer |
 | **Runtime (Excel)** | **None yet** (#28) | — | — |
 
 The checks behind each class are on [Test Catalogue](Test-Catalogue).
@@ -57,7 +57,7 @@ The checks behind each class are on [Test Catalogue](Test-Catalogue).
 | **Build and sync scripts** | `tools/Build-Workbook.ps1` and `tools/Sync-FRTB-VBA.ps1`, and their `.cmd` launchers, have not run in Excel. The sync script's file selection, name checks, line-ending conversion and module sets are tested offline in PowerShell 7; the Excel import, backup and save are untested |
 | **Excel round trip** (#30) | `tools/Export-FRTB-VBA.ps1` has not run in Excel; `tools/compare_vba_export.py` is tested only on synthetic exports |
 | **Excel-only presentation** | Buttons, autofilters, frozen panes, tab colors and conditional styling were checked only as LibreOffice renders them; `Dev_ExportModules` and the message boxes were not run |
-| **Regulatory correctness** | The reference and the VBA share the same reading of MAR21–MAR23, so their agreement does not prove that reading right; the interpretations decided in #29 are the owner's readings, not an independent confirmation |
+| **Regulatory correctness** | The reference and the VBA share the same reading of MAR21–MAR23, so their agreement does not prove that reading right; the interpretations decided in #29 are my readings, not an independent confirmation |
 | **Real portfolios and performance** | Only the synthetic sample and small cases have run; the engine uses simple loops and has not been timed on large inputs |
 
 ---

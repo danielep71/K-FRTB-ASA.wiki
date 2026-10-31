@@ -57,10 +57,10 @@ Details on [Regulatory Basis](Regulatory-Basis#-interpretations-still-open).
 | Issue | Item |
 | --- | --- |
 | [#20](https://github.com/danielep71/K-FRTB-SA/issues/20) | The Excel VBA workbook prototype |
-| [#28](https://github.com/danielep71/K-FRTB-SA/issues/28) | Excel host build, compile, execution and evidence |
+| [#28](https://github.com/danielep71/K-FRTB-SA/issues/28) | Excel host build, compile, execution and evidence, on a frozen `release/v0.3.0` candidate |
 | [#30](https://github.com/danielep71/K-FRTB-SA/issues/30) | The Excel round trip of the template and modules |
 | [#32](https://github.com/danielep71/K-FRTB-SA/issues/32) | Prototype evaluation and evidence closeout |
-| [#29](https://github.com/danielep71/K-FRTB-SA/issues/29) | The interpretations above: decided and implemented; the issue stays open for its remaining criteria |
+| [#29](https://github.com/danielep71/K-FRTB-SA/issues/29) | The interpretations above: decided and implemented; closed on October 31, 2026 |
 
 The states of these issues change; the
 [issue list](https://github.com/danielep71/K-FRTB-SA/issues) is current.
