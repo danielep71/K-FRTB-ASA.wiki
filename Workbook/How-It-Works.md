@@ -9,7 +9,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** The [workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md#source-of-truth) and the [repository structure](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/REPOSITORY_STRUCTURE.md) govern; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** The [workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md#source-of-truth) and the [repository structure](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/REPOSITORY_STRUCTURE.md) govern; where this page differs, the repository wins.
 
 How a run flows through the modules, which module owns what, and how the
 template, the modules and the built workbook relate.
@@ -83,7 +83,7 @@ src/modules/*.bas  ──►  tools/build_template.py  ──►  src/workbook/F
                                                          │
                                          tools/Build-Workbook.ps1 (Excel)
                                                          ▼
-                                     dist/K-FRTB-SA.xlsm   (build output, not committed)
+                                     dist/K-FRTB-ASA.xlsm   (build output, not committed)
 ```
 
 - **The exported VBA modules are the source of truth.**
@@ -94,7 +94,7 @@ src/modules/*.bas  ──►  tools/build_template.py  ──►  src/workbook/F
   it headless in LibreOffice, and `tools/update_expected.py` rebuilds it when
   the expected values change. A test fails when the committed template
   differs from a fresh build.
-- **The workbook** `dist\K-FRTB-SA.xlsm` is built from the template plus the
+- **The workbook** `dist\K-FRTB-ASA.xlsm` is built from the template plus the
   modules, and `/dist/` is ignored: no macro-enabled workbook is committed.
 
 So every line of calculation code and every default parameter is
@@ -147,4 +147,4 @@ identifiers on import. Neither tool has run on a real Excel export yet (see
 ## 🔗 Related
 
 - [Getting Started](Getting-Started) · [Test Catalogue](Test-Catalogue) · [Validation Approach](Validation-Approach) · [Home](Home)
-- Repository: [workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md) · [repository structure](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/REPOSITORY_STRUCTURE.md) · [src/README.md](https://github.com/danielep71/K-FRTB-SA/blob/main/src/README.md) · [tools/README.md](https://github.com/danielep71/K-FRTB-SA/blob/main/tools/README.md)
+- Repository: [workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md) · [repository structure](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/REPOSITORY_STRUCTURE.md) · [src/README.md](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/README.md) · [tools/README.md](https://github.com/danielep71/K-FRTB-ASA/blob/main/tools/README.md)

@@ -9,7 +9,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** The [README limitations](https://github.com/danielep71/K-FRTB-SA/blob/main/README.md#limitations), the [roadmap](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/ROADMAP.md) and the [live milestones](https://github.com/danielep71/K-FRTB-SA/milestones) govern; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** The [README limitations](https://github.com/danielep71/K-FRTB-ASA/blob/main/README.md#limitations), the [roadmap](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/ROADMAP.md) and the [live milestones](https://github.com/danielep71/K-FRTB-ASA/milestones) govern; where this page differs, the repository wins.
 
 What the prototype does not do, which decisions are still open, and where
 the work goes next. The issue tracker is authoritative for current progress.
@@ -20,7 +20,7 @@ the work goes next. The issue tracker is authoritative for current progress.
 
 | Area | Limitation |
 | --- | --- |
-| Excel | Not compiled or run in desktop Excel yet; LibreOffice's VBA support is not Excel's (#28) |
+| Excel | First build, compile, regression and round trips recorded at `323260b` on one Windows/Excel host ([Excel record](https://github.com/danielep71/K-FRTB-ASA/blob/4a3b97412e7a3b7f4c80b736d239a88377f851d5/docs/evidence/2026-10-31-excel-run-323260b.md)); synchronization and other manual cases remain open (#28/#72/#85/#206) |
 | Release | No published release, workbook download or user manual: build the workbook from source |
 | Risk classes | CSR securitization (non-CTP and CTP) not implemented; rows are rejected |
 | DRC | Securitizations and the correlation trading portfolio not implemented |
@@ -56,20 +56,20 @@ Details on [Regulatory Basis](Regulatory-Basis#-interpretations-still-open).
 
 | Issue | Item |
 | --- | --- |
-| [#20](https://github.com/danielep71/K-FRTB-SA/issues/20) | The Excel VBA workbook prototype |
-| [#28](https://github.com/danielep71/K-FRTB-SA/issues/28) | Excel host build, compile, execution and evidence, on a frozen `release/v0.3.0` candidate |
-| [#30](https://github.com/danielep71/K-FRTB-SA/issues/30) | The Excel round trip of the template and modules |
-| [#32](https://github.com/danielep71/K-FRTB-SA/issues/32) | Prototype evaluation and evidence closeout |
-| [#29](https://github.com/danielep71/K-FRTB-SA/issues/29) | The interpretations above: decided and implemented; closed on October 31, 2026 |
+| [#20](https://github.com/danielep71/K-FRTB-ASA/issues/20) | The Excel VBA workbook prototype |
+| [#28](https://github.com/danielep71/K-FRTB-ASA/issues/28) | Excel host build, compile, execution and evidence, on a frozen `release/v0.3.0` candidate |
+| [#30](https://github.com/danielep71/K-FRTB-ASA/issues/30) | The Excel round trip of the template and modules |
+| [#32](https://github.com/danielep71/K-FRTB-ASA/issues/32) | Prototype evaluation and evidence closeout |
+| [#29](https://github.com/danielep71/K-FRTB-ASA/issues/29) | The interpretations above: decided and implemented; closed on October 31, 2026 |
 
 The states of these issues change; the
-[issue list](https://github.com/danielep71/K-FRTB-SA/issues) is current.
+[issue list](https://github.com/danielep71/K-FRTB-ASA/issues) is current.
 
 ---
 
 ## 🗺️ Roadmap
 
-The [roadmap](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/ROADMAP.md)
+The [roadmap](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/ROADMAP.md)
 records the milestone plan from the repository setup to the first certified
 release. Milestones carry no dates or release promises.
 
@@ -86,11 +86,11 @@ release. Milestones carry no dates or release promises.
 | 🏁 First certified release | Methodological, numerical and technical approval on the same commit and workbook |
 
 The milestone names and numbers on GitHub are authoritative; see the
-[milestones](https://github.com/danielep71/K-FRTB-SA/milestones).
+[milestones](https://github.com/danielep71/K-FRTB-ASA/milestones).
 
 ---
 
 ## 🔗 Related
 
 - [Regulatory Basis](Regulatory-Basis) · [Validation Approach](Validation-Approach) · [Getting Started](Getting-Started) · [Home](Home)
-- Repository: [README, limitations](https://github.com/danielep71/K-FRTB-SA/blob/main/README.md#limitations) · [roadmap](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/ROADMAP.md) · [scope](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/SCOPE.md)
+- Repository: [README, limitations](https://github.com/danielep71/K-FRTB-ASA/blob/main/README.md#limitations) · [roadmap](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/ROADMAP.md) · [scope](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/SCOPE.md)

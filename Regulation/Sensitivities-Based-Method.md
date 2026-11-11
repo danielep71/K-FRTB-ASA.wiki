@@ -9,7 +9,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [docs/methodology.md](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#-sensitivities-based-method) governs; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** [docs/methodology.md](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#-sensitivities-based-method) governs; where this page differs, the repository wins.
 
 The sensitivities-based method (SBM) turns sensitivities to prescribed risk
 factors into a capital requirement. This page follows the calculation from
@@ -185,7 +185,7 @@ correlation for commodity. For other-sector buckets,
 
 The curvature risk weights of MAR21.98–MAR21.99 are not used: the CVRs are
 computed by the bank and already contain the shock, sized as the
-[curvature input contract](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#curvature-input-contract-mar215-mar2198-mar2199)
+[curvature input contract](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#curvature-input-contract-mar215-mar2198-mar2199)
 states (FX and equity: a relative shift equal to the delta risk weight;
 GIRR, CSR and commodity: a parallel shift by the bucket's highest delta risk
 weight). The workbook takes no position on whether the √2 discretions reduce
@@ -237,4 +237,4 @@ See [Outputs and Log](Outputs-and-Log).
 
 - [Risk Classes and Parameters](Risk-Classes-and-Parameters) · [Worked Examples](Worked-Examples) · [Inputs](Inputs) · [Home](Home)
 - Official text: [MAR21](https://www.bis.org/basel_framework/chapter/MAR/21.htm?inforce=20230101&published=20200327)
-- Repository: [methodology, SBM](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#-sensitivities-based-method) · [`CORE_SBM`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/CORE_SBM.bas)
+- Repository: [methodology, SBM](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#-sensitivities-based-method) · [`CORE_SBM`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/CORE_SBM.bas)

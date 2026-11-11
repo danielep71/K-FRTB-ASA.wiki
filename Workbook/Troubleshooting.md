@@ -4,20 +4,22 @@
 
 ![Section](https://img.shields.io/badge/Section-Workbook-217346?style=flat-square)
 ![First stop](https://img.shields.io/badge/First_stop-the_Log_sheet-0969da?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel_behavior-not_yet_observed-6E7781?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel_behavior-partially_observed-217346?style=flat-square)
 
 </p>
 
-> 📌 **Guide, not policy.** The [workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md) governs; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** The [workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md) governs; where this page differs, the repository wins.
 
 What to do when a run stops, a row is missing from the results, or the build
 or the macros do not start. The messages are listed in full on
 [Outputs and Log](Outputs-and-Log#-log).
 
 > [!NOTE]
-> The workbook has not yet run in desktop Excel. The Excel-specific entries
-> below follow the scripts and the documentation; report anything different
-> in an [issue](https://github.com/danielep71/K-FRTB-SA/issues).
+> The [Excel record](https://github.com/danielep71/K-FRTB-ASA/blob/4a3b97412e7a3b7f4c80b736d239a88377f851d5/docs/evidence/2026-10-31-excel-run-323260b.md) covers one Windows/Excel host and candidate `323260b`.
+> It includes a failed calculation, but does not exercise every failure path
+> or synchronization. The entries below also follow the source and
+> documentation; report differences in an
+> [issue](https://github.com/danielep71/K-FRTB-ASA/issues).
 
 ---
 
@@ -95,15 +97,15 @@ sheet is empty.
 
 ## 💬 Still stuck
 
-Open an [issue](https://github.com/danielep71/K-FRTB-SA/issues) with the
+Open an [issue](https://github.com/danielep71/K-FRTB-ASA/issues) with the
 commit you built from, the Excel version and the `Log` lines. Use synthetic
 data only: never attach a real portfolio. Report a suspected vulnerability
 privately, through the
-[security policy](https://github.com/danielep71/K-FRTB-SA/blob/main/SECURITY.md).
+[security policy](https://github.com/danielep71/K-FRTB-ASA/blob/main/SECURITY.md).
 
 ---
 
 ## 🔗 Related
 
 - [Outputs and Log](Outputs-and-Log) · [Inputs](Inputs) · [Getting Started](Getting-Started) · [Home](Home)
-- Repository: [workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md) · [`CORE_Util`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/CORE_Util.bas)
+- Repository: [workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md) · [`CORE_Util`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/CORE_Util.bas)

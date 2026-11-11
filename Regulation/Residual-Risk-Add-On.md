@@ -9,7 +9,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [docs/methodology.md](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#-residual-risk-add-on-mar23) governs; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** [docs/methodology.md](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#-residual-risk-add-on-mar23) governs; where this page differs, the repository wins.
 
 The residual risk add-on (RRAO) is a simple, conservative charge for risks
 the sensitivities-based method and the default risk charge do not capture.
@@ -65,7 +65,7 @@ RRAO = 1.0% x 5,000,000 + 0.1% x (20,000,000 + 7,500,000) = 50,000 + 27,500 = 77
 ## 🚫 What the workbook does not decide
 
 **Eligibility is an input.** The user decides whether an instrument bears
-residual risk and in which category; K-FRTB-SA does not classify
+residual risk and in which category; K-FRTB-ASA does not classify
 instruments. MAR23.8 also requires that the RRAO scope does not change the
 risk factors covered by delta, vega, curvature and DRC: an RRAO instrument
 still contributes its sensitivities to the SBM.
@@ -90,4 +90,4 @@ Supervisors may add a Pillar 2 charge where the RRAO is not prudent enough
 
 - [FRTB-SA Overview](FRTB-SA-Overview) · [Worked Examples](Worked-Examples) · [Inputs](Inputs#-in_rrao) · [Home](Home)
 - Official text: [MAR23](https://www.bis.org/committees/bcbs/basel-framework/standard/mar/23/inforce/2023-01-01/published/2020-03-27)
-- Repository: [methodology, RRAO](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#-residual-risk-add-on-mar23) · [`CORE_RRAO`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/CORE_RRAO.bas)
+- Repository: [methodology, RRAO](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#-residual-risk-add-on-mar23) · [`CORE_RRAO`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/CORE_RRAO.bas)

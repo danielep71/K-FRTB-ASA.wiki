@@ -9,16 +9,17 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [INSTALLATION.md](https://github.com/danielep71/K-FRTB-SA/blob/main/INSTALLATION.md) and the [workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md) govern; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** [INSTALLATION.md](https://github.com/danielep71/K-FRTB-ASA/blob/main/INSTALLATION.md) and the [workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md) govern; where this page differs, the repository wins.
 
 From a clone of the repository to a first run of the workbook. There is no
 released workbook yet: you build it from the template and the VBA source.
 
 > [!WARNING]
-> The build and the workbook have **not yet been run in desktop Excel**. The
-> VBA has run only headless in LibreOffice (see
-> [Validation Approach](Validation-Approach)). Report what you find in an
-> [issue](https://github.com/danielep71/K-FRTB-SA/issues).
+> The [Excel record](https://github.com/danielep71/K-FRTB-ASA/blob/4a3b97412e7a3b7f4c80b736d239a88377f851d5/docs/evidence/2026-10-31-excel-run-323260b.md) covers candidate `323260b` on `release/v0.3.0`,
+> on one Windows/Excel host. It does not validate an arbitrary checkout,
+> synchronization, other hosts or the remaining manual cases. See
+> [Validation Approach](Validation-Approach); report findings in an
+> [issue](https://github.com/danielep71/K-FRTB-ASA/issues).
 
 ---
 
@@ -37,11 +38,11 @@ The workbook needs no add-in, COM component, DLL or extra VBA reference.
 ## 1️⃣ Clone and check
 
 Prototype work integrates on `release/v0.2.0`; `main` is the stable default
-([governance](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/GOVERNANCE.md)).
+([governance](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/GOVERNANCE.md)).
 
 ```sh
-git clone https://github.com/danielep71/K-FRTB-SA.git
-cd K-FRTB-SA
+git clone https://github.com/danielep71/K-FRTB-ASA.git
+cd K-FRTB-ASA
 python3 tools/vba_lint.py
 ```
 
@@ -75,8 +76,8 @@ Without LibreOffice the reconciliation tests are skipped, unless
    The script opens a copy of `src\workbook\FRTB_Template.xlsx`, imports the
    modules of `src\modules` and `tests\modules`, runs `FinishWorkbook` (sheet
    buttons and saved view settings), the calculation and the regression
-   test, and saves `dist\K-FRTB-SA.xlsm`.
-3. Open `dist\K-FRTB-SA.xlsm` and run **Debug → Compile VBAProject** in the
+   test, and saves `dist\K-FRTB-ASA.xlsm`.
+3. Open `dist\K-FRTB-ASA.xlsm` and run **Debug → Compile VBAProject** in the
    VBA editor (**Alt+F11**).
 
 | Option | Effect |
@@ -153,7 +154,7 @@ template change needs a new build: a synchronization changes the VBA only.
 After a synchronization, run **Debug → Compile VBAProject** and, in a
 development workbook, the regression test.
 
-See the [workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md#updating-an-existing-workbook)
+See the [workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md#updating-an-existing-workbook)
 for the PowerShell options (`-WorkbookPath`, `-Mode`, `-SourceDir`, `-Force`,
 `-NoBackup`, `-Visible`).
 
@@ -162,4 +163,4 @@ for the PowerShell options (`-WorkbookPath`, `-Mode`, `-SourceDir`, `-Force`,
 ## 🔗 Related
 
 - [Workbook Guide](Workbook-Guide) · [Inputs](Inputs) · [Troubleshooting](Troubleshooting) · [Home](Home)
-- Repository: [INSTALLATION.md](https://github.com/danielep71/K-FRTB-SA/blob/main/INSTALLATION.md) · [workbook guide, building](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md#building-the-workbook-windows-excel) · [README, quick start](https://github.com/danielep71/K-FRTB-SA/blob/main/README.md#quick-start)
+- Repository: [INSTALLATION.md](https://github.com/danielep71/K-FRTB-ASA/blob/main/INSTALLATION.md) · [workbook guide, building](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md#building-the-workbook-windows-excel) · [README, quick start](https://github.com/danielep71/K-FRTB-ASA/blob/main/README.md#quick-start)

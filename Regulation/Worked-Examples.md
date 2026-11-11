@@ -9,7 +9,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** The expected values embedded in [`M_Setup`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/M_Setup.bas) and the [independent reference](https://github.com/danielep71/K-FRTB-SA/blob/main/tests/frtb_reference.py) govern; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** The expected values embedded in [`M_Setup`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/M_Setup.bas) and the [independent reference](https://github.com/danielep71/K-FRTB-ASA/blob/main/tests/frtb_reference.py) govern; where this page differs, the repository wins.
 
 This page works through parts of the sample portfolio by hand, with the
 formulas of the regulation pages, and shows that the result is the figure the
@@ -208,4 +208,4 @@ in-workbook regression test (see [Test Catalogue](Test-Catalogue)).
 ## 🔗 Related
 
 - [Sensitivities-Based Method](Sensitivities-Based-Method) · [Risk Classes and Parameters](Risk-Classes-and-Parameters) · [Default Risk Charge](Default-Risk-Charge) · [Residual Risk Add-On](Residual-Risk-Add-On) · [Home](Home)
-- Repository: [sample portfolio and expected values in `M_Setup`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/M_Setup.bas) · [hand-calculated tests](https://github.com/danielep71/K-FRTB-SA/blob/main/tests/test_reference.py)
+- Repository: [sample portfolio and expected values in `M_Setup`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/M_Setup.bas) · [hand-calculated tests](https://github.com/danielep71/K-FRTB-ASA/blob/main/tests/test_reference.py)

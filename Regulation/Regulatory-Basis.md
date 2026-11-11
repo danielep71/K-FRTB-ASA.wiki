@@ -9,9 +9,9 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [docs/SCOPE.md](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/SCOPE.md) and the [methodology](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md) govern; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** [docs/SCOPE.md](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/SCOPE.md) and the [methodology](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md) govern; where this page differs, the repository wins.
 
-This page states which regulation K-FRTB-SA follows, what part of it the
+This page states which regulation K-FRTB-ASA follows, what part of it the
 prototype implements, which choices a user can make, and what the existing
 evidence does and does not establish.
 
@@ -100,7 +100,7 @@ I decided the six readings of the methodology on October 27, 2026
 
 ## 🧪 What the evidence establishes
 
-The [validation record](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/validation.md)
+The [validation record](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/validation.md)
 separates four kinds of evidence. They establish different things:
 
 | Kind | What exists | What it shows | What it does not show |
@@ -119,7 +119,7 @@ that reading is correct. Excel compilation and runtime evidence is pending
 
 ## 🗺️ Where the scope goes next
 
-The [roadmap](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/ROADMAP.md)
+The [roadmap](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/ROADMAP.md)
 sets the path from this prototype to a first certified release. The next
 milestone fixes exactly what will be certified: the standard and its version,
 any CRR profile, the included products, the exclusions and the
@@ -131,4 +131,4 @@ validator's role, the target platform and the supported Excel environments.
 ## 🔗 Related
 
 - [FRTB-SA Overview](FRTB-SA-Overview) · [Regulatory Sources](Regulatory-Sources) · [Open Items and Limitations](Open-Items-and-Limitations) · [Home](Home)
-- Repository: [scope](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/SCOPE.md) · [methodology, interpretations](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#interpretations-and-simplifications-to-review) · [validation](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/validation.md)
+- Repository: [scope](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/SCOPE.md) · [methodology, interpretations](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#interpretations-and-simplifications-to-review) · [validation](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/validation.md)

@@ -9,9 +9,9 @@
 
 </p>
 
-> 📌 **Guide, not policy.** The [BIS check](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#bis-check) of the methodology and the [source and validation policy](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/SCOPE.md#source-and-validation-policy) govern; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** The [BIS check](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#bis-check) of the methodology and the [source and validation policy](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/SCOPE.md#source-and-validation-policy) govern; where this page differs, the repository wins.
 
-K-FRTB-SA cites its rules from the chapters of the Basel Framework. This page
+K-FRTB-ASA cites its rules from the chapters of the Basel Framework. This page
 lists those chapters, what each is relied on for, in which version it was
 read and when, and what has deliberately not been checked.
 
@@ -27,7 +27,7 @@ engine produces from it; that is the job of the tests (see
   which may differ in content and in dates.
 - **EU CRR:** binding EU legislation. The authentic acts are those published
   in the Official Journal; a consolidated EUR-Lex text is a reference tool
-  with no legal effect of its own. K-FRTB-SA has **no EU profile**: the CRR
+  with no legal effect of its own. K-FRTB-ASA has **no EU profile**: the CRR
   is listed as a research reference only.
 
 ---
@@ -45,7 +45,7 @@ engine produces from it; that is the job of the tests (see
 
 ### Context only (diagrams)
 
-These chapters are cited by the [market risk diagrams](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/assets/market-risk/README.md)
+These chapters are cited by the [market risk diagrams](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/assets/market-risk/README.md)
 to place FRTB-SA among the other approaches. Nothing in the engine depends
 on them.
 
@@ -70,7 +70,7 @@ on them.
 ## ✅ The BIS check
 
 On 2026-10-17 every parameter and rule of the
-[methodology](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md)
+[methodology](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md)
 was compared with the BIS Basel Framework pages. The check confirmed the risk
 weights, correlations, scenario formulas, curvature rules, DRC and RRAO
 parameters, and led to these corrections:
@@ -86,7 +86,7 @@ parameters, and led to these corrections:
 
 The parameter values the check confirmed are typed a second time,
 independently of the workbook code, in
-[`tests/regulatory_defaults.py`](https://github.com/danielep71/K-FRTB-SA/blob/main/tests/regulatory_defaults.py).
+[`tests/regulatory_defaults.py`](https://github.com/danielep71/K-FRTB-ASA/blob/main/tests/regulatory_defaults.py).
 A test compares them with the `P_*` sheets of every build (see
 [Test Catalogue](Test-Catalogue)).
 
@@ -94,7 +94,7 @@ A test compares them with the `P_*` sheets of every build (see
 
 ## 🧾 How a rule is recorded
 
-The [source and validation policy](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/SCOPE.md#source-and-validation-policy)
+The [source and validation policy](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/SCOPE.md#source-and-validation-policy)
 asks, before a rule is implemented, for:
 
 - the issuer, title, direct URL, chapter or article;
@@ -113,7 +113,7 @@ rule in the methodology and on the `P_*` sheets carries its MAR paragraph.
 | Item | State |
 | --- | --- |
 | Stored copies of the source texts, with hashes | Not kept: the sources are cited by URL and version only |
-| A requirement → source → formula → parameter → test matrix | Planned for the regulatory baseline milestone ([roadmap](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/ROADMAP.md)) |
+| A requirement → source → formula → parameter → test matrix | Planned for the regulatory baseline milestone ([roadmap](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/ROADMAP.md)) |
 | Published numerical examples | None used: expected values come from an independent reference and hand calculations (see [Validation Approach](Validation-Approach)) |
 | National implementations (EU CRR3, other jurisdictions) | Not checked |
 
@@ -122,4 +122,4 @@ rule in the methodology and on the `P_*` sheets carries its MAR paragraph.
 ## 🔗 Related
 
 - [FRTB-SA Overview](FRTB-SA-Overview) · [Regulatory Basis](Regulatory-Basis) · [Validation Approach](Validation-Approach) · [Home](Home)
-- Repository: [methodology, BIS check](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#bis-check) · [scope, source policy](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/SCOPE.md#source-and-validation-policy) · [market risk diagrams, sources](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/assets/market-risk/README.md)
+- Repository: [methodology, BIS check](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#bis-check) · [scope, source policy](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/SCOPE.md#source-and-validation-policy) · [market risk diagrams, sources](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/assets/market-risk/README.md)

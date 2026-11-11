@@ -9,7 +9,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** The `P_*` sheets of the [template](https://github.com/danielep71/K-FRTB-SA/blob/main/src/workbook/FRTB_Template.xlsx) and the [methodology](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#risk-weights-and-correlations) govern; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** The `P_*` sheets of the [template](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/workbook/FRTB_Template.xlsx) and the [methodology](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#risk-weights-and-correlations) govern; where this page differs, the repository wins.
 
 The buckets, risk weights and correlations of the five implemented risk
 classes, as the `P_*` sheets of the template hold them. Every value is an
@@ -221,4 +221,4 @@ the sample portfolio no longer applies.
 
 - [Sensitivities-Based Method](Sensitivities-Based-Method) · [Worked Examples](Worked-Examples) · [Inputs](Inputs) · [Home](Home)
 - Official text: [MAR21](https://www.bis.org/basel_framework/chapter/MAR/21.htm?inforce=20230101&published=20200327)
-- Repository: [methodology, risk weights and correlations](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#risk-weights-and-correlations) · [`M_Setup` parameter tables](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/M_Setup.bas) · [`tests/regulatory_defaults.py`](https://github.com/danielep71/K-FRTB-SA/blob/main/tests/regulatory_defaults.py)
+- Repository: [methodology, risk weights and correlations](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#risk-weights-and-correlations) · [`M_Setup` parameter tables](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/M_Setup.bas) · [`tests/regulatory_defaults.py`](https://github.com/danielep71/K-FRTB-ASA/blob/main/tests/regulatory_defaults.py)

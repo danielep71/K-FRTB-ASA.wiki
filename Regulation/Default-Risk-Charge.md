@@ -9,7 +9,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [docs/methodology.md](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#-default-risk-capital-non-securitizations-mar22) governs; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** [docs/methodology.md](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#-default-risk-capital-non-securitizations-mar22) governs; where this page differs, the repository wins.
 
 The default risk capital requirement (DRC) captures **jump-to-default** risk:
 the loss if an issuer defaults, which credit spread sensitivities do not
@@ -20,7 +20,7 @@ position to the DRC total.
 
 ## 📦 Scope
 
-| Category of MAR22 | K-FRTB-SA |
+| Category of MAR22 | K-FRTB-ASA |
 | --- | --- |
 | Non-securitizations | Implemented |
 | Securitizations (non-correlation trading portfolio) | Not implemented |
@@ -84,7 +84,7 @@ at least one year (MAR22.16 and its FAQ); any other maturity rejects the row
 
 Long and short positions to the **same obligor** may offset, but a short
 offsets a long only when the short ranks the **same as or junior to** the
-long. K-FRTB-SA applies the shorts from the most junior rank upward, which
+long. K-FRTB-ASA applies the shorts from the most junior rank upward, which
 maximizes the eligible offset:
 
 ```text
@@ -154,4 +154,4 @@ portfolio is on [Worked Examples](Worked-Examples#-default-risk-charge).
 
 - [FRTB-SA Overview](FRTB-SA-Overview) · [Worked Examples](Worked-Examples) · [Inputs](Inputs#-in_drc) · [Home](Home)
 - Official text: [MAR22](https://www.bis.org/basel_framework/chapter/MAR/22.htm?inforce=20230101&published=20200327)
-- Repository: [methodology, DRC](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#-default-risk-capital-non-securitizations-mar22) · [`CORE_DRC`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/CORE_DRC.bas)
+- Repository: [methodology, DRC](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#-default-risk-capital-non-securitizations-mar22) · [`CORE_DRC`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/CORE_DRC.bas)

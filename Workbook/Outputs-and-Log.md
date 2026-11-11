@@ -9,7 +9,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** The [workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md#sheets) and the engine modules govern; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** The [workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md#sheets) and the engine modules govern; where this page differs, the repository wins.
 
 What each output sheet holds after **Run FRTB-SA**, how to read it, and the
 messages `Log` can show. Every output sheet is rewritten on every run and
@@ -122,7 +122,7 @@ See [Default Risk Charge](Default-Risk-Charge).
 
 Every run writes `Level`, `Source` and `Message` rows:
 
-- `INFO` lines open and close the run (`K-FRTB-SA 0.2.0-prototype started`,
+- `INFO` lines open and close the run (`K-FRTB-ASA 0.2.0-prototype started`,
   `Finished with n error(s) and m warning(s)`);
 - `ERROR` lines name a rejected input row (`In_Delta row 12`) or the reason
   the run stopped;
@@ -178,4 +178,4 @@ See [Troubleshooting](Troubleshooting).
 ## 🔗 Related
 
 - [Inputs](Inputs) · [Troubleshooting](Troubleshooting) · [Worked Examples](Worked-Examples) · [Home](Home)
-- Repository: [workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md#sheets) · [`M_Main`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/M_Main.bas) · [`CORE_SBM`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/CORE_SBM.bas) · [`CORE_DRC`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/CORE_DRC.bas)
+- Repository: [workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md#sheets) · [`M_Main`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/M_Main.bas) · [`CORE_SBM`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/CORE_SBM.bas) · [`CORE_DRC`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/CORE_DRC.bas)

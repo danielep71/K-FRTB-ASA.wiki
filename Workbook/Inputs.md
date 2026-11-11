@@ -9,7 +9,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** The [methodology inputs](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#-inputs), the [workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md) and the template govern; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** The [methodology inputs](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#-inputs), the [workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md) and the template govern; where this page differs, the repository wins.
 
 The settings on **Control**, the five input sheets column by column, the
 parameter sheets and the rules every value must meet. Every amount is in the
@@ -116,7 +116,7 @@ Both CVRs are required, entered before any FX divisor. With
 divided by 1.5 when read; with `FX_CURVATURE_DIVISOR_ALL`, every FX row is.
 For FX, use up to two rows per currency, one for each kind of option; they
 are netted after the divisor. The shocks the CVRs must follow are in the
-[curvature input contract](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#curvature-input-contract-mar215-mar2198-mar2199).
+[curvature input contract](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#curvature-input-contract-mar215-mar2198-mar2199).
 
 > [!IMPORTANT]
 > `RefReportingCcy` moved `Comment` from column J to column K (#144). In a
@@ -194,4 +194,4 @@ The values are on [Risk Classes and Parameters](Risk-Classes-and-Parameters).
 ## 🔗 Related
 
 - [Workbook Guide](Workbook-Guide) · [Outputs and Log](Outputs-and-Log) · [Troubleshooting](Troubleshooting) · [Home](Home)
-- Repository: [methodology, inputs](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md#-inputs) · [workbook guide, numeric cells](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md#numeric-cells-and-numeric-text) · [`CORE_Params`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/CORE_Params.bas)
+- Repository: [methodology, inputs](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md#-inputs) · [workbook guide, numeric cells](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md#numeric-cells-and-numeric-text) · [`CORE_Params`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/CORE_Params.bas)

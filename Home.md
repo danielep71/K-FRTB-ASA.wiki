@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📈 K-FRTB-SA Wiki
+# 📈 K-FRTB-ASA Wiki
 
 **FRTB standardized approach for market risk in Excel VBA**
 
@@ -8,20 +8,20 @@
 [![Status](https://img.shields.io/badge/Status-Prototype_0.2.0-D93F0B?style=flat-square)](Open-Items-and-Limitations)
 [![Reconciliation](https://img.shields.io/badge/Reconciliation-LibreOffice_vs_reference-2ea44f?style=flat-square)](Validation-Approach)
 [![Regression](https://img.shields.io/badge/Regression-52_items-2ea44f?style=flat-square)](Test-Catalogue)
-[![Excel evidence](https://img.shields.io/badge/Excel_evidence-pending-6E7781?style=flat-square)](Validation-Approach#-what-is-not-validated)
-[![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)](https://github.com/danielep71/K-FRTB-SA/blob/main/LICENSE)
+[![Excel evidence](https://img.shields.io/badge/Excel_evidence-partial-217346?style=flat-square)](Validation-Approach#-what-is-not-validated)
+[![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)](https://github.com/danielep71/K-FRTB-ASA/blob/main/LICENSE)
 
 </div>
 
 > 📌 **Guide, not policy.** The versioned documents in the
-> [repository](https://github.com/danielep71/K-FRTB-SA) govern: the
-> [README](https://github.com/danielep71/K-FRTB-SA/blob/main/README.md), the
-> [methodology](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md),
-> the [workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md)
-> and the [validation record](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/validation.md).
+> [repository](https://github.com/danielep71/K-FRTB-ASA) govern: the
+> [README](https://github.com/danielep71/K-FRTB-ASA/blob/main/README.md), the
+> [methodology](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md),
+> the [workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md)
+> and the [validation record](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/validation.md).
 > Where a wiki page differs from them, the repository wins.
 
-K-FRTB-SA calculates the **standardized approach capital requirement for
+K-FRTB-ASA calculates the **standardized approach capital requirement for
 market risk** of the Basel Framework. It covers the sensitivities-based method
 (SBM, MAR21), the default risk capital requirement for non-securitizations
 (DRC, MAR22) and the residual risk add-on (RRAO, MAR23). You enter
@@ -38,8 +38,11 @@ macro-free template and the exported modules.
 **Status: prototype 0.2.0.** The VBA runs headless in LibreOffice and
 reproduces every output of an independent Python reference. It does so on a
 synthetic sample portfolio and on a variant with all discretions and invalid
-rows. It has **not yet been compiled or run in desktop Excel**, and no result
-is validated for regulatory use. See
+rows. The first desktop Excel run, on October 31, 2026, covers candidate
+`323260bb38116cd64c616e7acd73af7d8bdc9482` on `release/v0.3.0`: builds,
+compiles, 52 regression items and both round trips passed on one Windows
+host, as recorded in the [Excel record](https://github.com/danielep71/K-FRTB-ASA/blob/4a3b97412e7a3b7f4c80b736d239a88377f851d5/docs/evidence/2026-10-31-excel-run-323260b.md). Further manual checks remain
+under #28, #72, #85 and #206. No result is validated for regulatory use. See
 [Open Items and Limitations](Open-Items-and-Limitations).
 
 ```text
@@ -53,7 +56,7 @@ RWA       = 12.5 x K_FRTB-SA                                         (MAR20.1)
 
 ## ⚖️ Regulation
 
-What the FRTB standardized approach requires, as K-FRTB-SA implements it,
+What the FRTB standardized approach requires, as K-FRTB-ASA implements it,
 with the MAR paragraph references.
 
 | Page | What it covers |
@@ -89,19 +92,19 @@ How to build, run and check the workbook, and how the repository is organized.
 
 | Document | Purpose |
 | --- | --- |
-| [README](https://github.com/danielep71/K-FRTB-SA/blob/main/README.md) | Overview, status, quick start, workbook and validation summary |
-| [Methodology](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md) | Formulas, parameters, BIS check and interpretation decisions |
-| [Workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md) | Source of truth, build, update, sheets, running and the round trip |
-| [Validation](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/validation.md) | Automated checks and what is not validated |
-| [Excel evidence](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/EXCEL_EVIDENCE.md) | The Excel evidence record and its validator |
-| [Scope](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/SCOPE.md) | Functional scope, platform decisions and the source and validation policy |
-| [Roadmap](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/ROADMAP.md) | Milestone plan up to the first certified release |
-| [Market risk diagrams](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/assets/market-risk/README.md) | The five method maps used on these pages |
-| [Governance](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/GOVERNANCE.md) · [Releasing](https://github.com/danielep71/K-FRTB-SA/blob/main/RELEASING.md) · [Contributing](https://github.com/danielep71/K-FRTB-SA/blob/main/CONTRIBUTING.md) | Branches, issues, releases and contributions |
-| [CHANGELOG](https://github.com/danielep71/K-FRTB-SA/blob/main/CHANGELOG.md) | Recorded changes |
-| [Issues](https://github.com/danielep71/K-FRTB-SA/issues) · [Milestones](https://github.com/danielep71/K-FRTB-SA/milestones) | Open work and progress |
-| [Security policy](https://github.com/danielep71/K-FRTB-SA/blob/main/SECURITY.md) | Private vulnerability reporting |
+| [README](https://github.com/danielep71/K-FRTB-ASA/blob/main/README.md) | Overview, status, quick start, workbook and validation summary |
+| [Methodology](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md) | Formulas, parameters, BIS check and interpretation decisions |
+| [Workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md) | Source of truth, build, update, sheets, running and the round trip |
+| [Validation](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/validation.md) | Automated checks and what is not validated |
+| [Excel evidence](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/EXCEL_EVIDENCE.md) | The Excel evidence record and its validator |
+| [Scope](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/SCOPE.md) | Functional scope, platform decisions and the source and validation policy |
+| [Roadmap](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/ROADMAP.md) | Milestone plan up to the first certified release |
+| [Market risk diagrams](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/assets/market-risk/README.md) | The five method maps used on these pages |
+| [Governance](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/GOVERNANCE.md) · [Releasing](https://github.com/danielep71/K-FRTB-ASA/blob/main/RELEASING.md) · [Contributing](https://github.com/danielep71/K-FRTB-ASA/blob/main/CONTRIBUTING.md) | Branches, issues, releases and contributions |
+| [CHANGELOG](https://github.com/danielep71/K-FRTB-ASA/blob/main/CHANGELOG.md) | Recorded changes |
+| [Issues](https://github.com/danielep71/K-FRTB-ASA/issues) · [Milestones](https://github.com/danielep71/K-FRTB-ASA/milestones) | Open work and progress |
+| [Security policy](https://github.com/danielep71/K-FRTB-ASA/blob/main/SECURITY.md) | Private vulnerability reporting |
 
 Questions and proposals go to the
-[issues](https://github.com/danielep71/K-FRTB-SA/issues). Keep every example
+[issues](https://github.com/danielep71/K-FRTB-ASA/issues). Keep every example
 synthetic: never post client, counterparty or position data.

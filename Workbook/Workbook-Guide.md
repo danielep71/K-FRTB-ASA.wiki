@@ -9,15 +9,15 @@
 
 </p>
 
-> 📌 **Guide, not policy.** The [workbook guide](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md#sheets) and the [template](https://github.com/danielep71/K-FRTB-SA/blob/main/src/workbook/FRTB_Template.xlsx) govern; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** The [workbook guide](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md#sheets) and the [template](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/workbook/FRTB_Template.xlsx) govern; where this page differs, the repository wins.
 
 The 22 sheets of the workbook, what each is for, the buttons and the layout
 conventions shared by every sheet.
 
 <p align="center">
   <img width="100%"
-       alt="K-FRTB-SA: total capital of the sample portfolio, SBM by correlation scenario and by risk class"
-       src="https://raw.githubusercontent.com/danielep71/K-FRTB-SA/main/docs/assets/FRTB_social_preview.png">
+       alt="K-FRTB-ASA: total capital of the sample portfolio, SBM by correlation scenario and by risk class"
+       src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/main/docs/assets/FRTB_social_preview.png">
 </p>
 
 ---
@@ -106,4 +106,4 @@ partial capital behind.
 ## 🔗 Related
 
 - [Getting Started](Getting-Started) · [Inputs](Inputs) · [Outputs and Log](Outputs-and-Log) · [How It Works](How-It-Works) · [Home](Home)
-- Repository: [workbook guide, sheets](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/workbook-guide.md#sheets) · [`M_Setup`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/M_Setup.bas) · [`CORE_Config`](https://github.com/danielep71/K-FRTB-SA/blob/main/src/modules/CORE_Config.bas)
+- Repository: [workbook guide, sheets](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/workbook-guide.md#sheets) · [`M_Setup`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/M_Setup.bas) · [`CORE_Config`](https://github.com/danielep71/K-FRTB-ASA/blob/main/src/modules/CORE_Config.bas)

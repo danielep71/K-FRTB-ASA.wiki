@@ -5,11 +5,11 @@
 ![Section](https://img.shields.io/badge/Section-Workbook-217346?style=flat-square)
 ![Suite](https://img.shields.io/badge/pytest-LibreOffice_reconciliation-2ea44f?style=flat-square)
 ![Regression](https://img.shields.io/badge/In--workbook_regression-52_items-2ea44f?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel_runs-none_yet-6E7781?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel_runs-one_recorded_host-217346?style=flat-square)
 
 </p>
 
-> 📌 **Guide, not policy.** The [validation record](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/validation.md#automated-checks) and [tests/README.md](https://github.com/danielep71/K-FRTB-SA/blob/main/tests/README.md) govern; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** The [validation record](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/validation.md#automated-checks) and [tests/README.md](https://github.com/danielep71/K-FRTB-ASA/blob/main/tests/README.md) govern; where this page differs, the repository wins.
 
 What each check runs, how, and what it shows. Expected values are derived by
 an independent Python reference, **never** copied from the VBA under test.
@@ -60,7 +60,9 @@ integrity** check runs on every pull request.
 | Excel evidence validator | `pytest tests/test_excel_evidence.py`, `python3 tools/check_excel_evidence.py --check-policy` | The validator accepts a consistent synthetic record and rejects tampered, incomplete or inconsistent ones |
 | Repository integrity | `python3 tools/check_repository.py` | Configuration, labels, tracked whitespace and local Markdown targets; maintenance only |
 
-No test runs Excel.
+No automated test in this catalogue runs Excel. The separate [Excel record](https://github.com/danielep71/K-FRTB-ASA/blob/4a3b97412e7a3b7f4c80b736d239a88377f851d5/docs/evidence/2026-10-31-excel-run-323260b.md)
+records desktop Excel execution at `323260b`; it is manual host evidence,
+not the result of these tests.
 
 ---
 
@@ -119,4 +121,4 @@ The values are listed on [Worked Examples](Worked-Examples#-the-totals).
 ## 🔗 Related
 
 - [Validation Approach](Validation-Approach) · [Worked Examples](Worked-Examples) · [How It Works](How-It-Works) · [Home](Home)
-- Repository: [validation](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/validation.md) · [tests/README.md](https://github.com/danielep71/K-FRTB-SA/blob/main/tests/README.md) · [independent reference](https://github.com/danielep71/K-FRTB-SA/blob/main/tests/frtb_reference.py) · [CI](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/CI.md)
+- Repository: [validation](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/validation.md) · [tests/README.md](https://github.com/danielep71/K-FRTB-ASA/blob/main/tests/README.md) · [independent reference](https://github.com/danielep71/K-FRTB-ASA/blob/main/tests/frtb_reference.py) · [CI](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/CI.md)

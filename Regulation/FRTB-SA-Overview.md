@@ -9,7 +9,7 @@
 
 </p>
 
-> 📌 **Guide, not policy.** [docs/methodology.md](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md) governs; where this page differs, the repository wins.
+> 📌 **Guide, not policy.** [docs/methodology.md](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md) governs; where this page differs, the repository wins.
 
 This page explains what the standardized approach of the Fundamental Review
 of the Trading Book (FRTB-SA) measures, where it sits among the capital
@@ -18,8 +18,9 @@ The formulas are on the pages linked below; the sources and their versions
 are on [Regulatory Sources](Regulatory-Sources).
 
 **Status at prototype 0.2.0:** SBM for five risk classes, DRC for
-non-securitizations and RRAO are implemented; the workbook has not yet run in
-desktop Excel. See [Regulatory Basis](Regulatory-Basis).
+non-securitizations and RRAO are implemented. The [Excel record](https://github.com/danielep71/K-FRTB-ASA/blob/4a3b97412e7a3b7f4c80b736d239a88377f851d5/docs/evidence/2026-10-31-excel-run-323260b.md)
+records the first desktop Excel run on candidate `323260b`, not every
+subsequent commit or host. See [Regulatory Basis](Regulatory-Basis).
 
 ---
 
@@ -31,7 +32,7 @@ the bank supplies sensitivities to prescribed risk factors and default and
 residual-risk positions, and the regulation prints the risk weights,
 correlations and aggregation rules.
 
-| Chapter | Content | Role in K-FRTB-SA |
+| Chapter | Content | Role in K-FRTB-ASA |
 | --- | --- | --- |
 | **MAR20** | Structure of the standardized approach: the three components, monthly calculation and reporting, the 12.5 conversion to RWA, the correlation trading portfolio | Total = SBM + DRC + RRAO |
 | **MAR21** | Sensitivities-based method: risk factors, sensitivities, risk weights, correlations, delta, vega and curvature aggregation | Implemented for GIRR, CSR non-securitization, equity, commodity and FX |
@@ -39,7 +40,7 @@ correlations and aggregation rules.
 | **MAR23** | Residual risk add-on | Implemented; eligibility is an input |
 
 The chapters have been in force since 1 January 2023 in the Basel Framework.
-Jurisdictions implement them through their own rules and dates; K-FRTB-SA
+Jurisdictions implement them through their own rules and dates; K-FRTB-ASA
 follows the Basel text and has no jurisdiction profile (see
 [Regulatory Basis](Regulatory-Basis)).
 
@@ -49,7 +50,7 @@ Market risk capital covers trading book positions and the FX and commodity
 risk of the banking book; the boundary between the two books is set by
 chapter RBC25. Within that perimeter a bank may use three methods:
 
-| Method | Chapters | K-FRTB-SA |
+| Method | Chapters | K-FRTB-ASA |
 | --- | --- | --- |
 | Standardized approach | MAR20–MAR23 | Implemented in part (see [Regulatory Basis](Regulatory-Basis)) |
 | Internal models approach (IMA), desk by desk | MAR30–MAR33 | Not implemented |
@@ -67,7 +68,7 @@ Market risk and CVA risk are **two separate capital requirements**. Each has
 its own approaches, and neither includes the other. The framework diagram
 maps both, with the earlier Basel rules each approach replaced:
 
-![Market risk and CVA risk as two separate capital requirements: market risk uses the internal models approach for approved desks (expected shortfall, non-modellable risk factors, default risk charge) and the standardized approach for other desks (sensitivities-based method, default risk charge, residual risk add-on); CVA risk uses BA-CVA, reduced or full, SA-CVA, delta and vega, or the MAR50.9 alternative; below each approach the earlier Basel rule; each requirement converts to risk-weighted assets at 12.5 times capital](https://raw.githubusercontent.com/danielep71/K-FRTB-SA/main/docs/assets/market-risk/Market_risk_framework.png)
+![Market risk and CVA risk as two separate capital requirements: market risk uses the internal models approach for approved desks (expected shortfall, non-modellable risk factors, default risk charge) and the standardized approach for other desks (sensitivities-based method, default risk charge, residual risk add-on); CVA risk uses BA-CVA, reduced or full, SA-CVA, delta and vega, or the MAR50.9 alternative; below each approach the earlier Basel rule; each requirement converts to risk-weighted assets at 12.5 times capital](https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/main/docs/assets/market-risk/Market_risk_framework.png)
 
 | Band | Approaches | Earlier rule below each approach |
 | --- | --- | --- |
@@ -75,7 +76,7 @@ maps both, with the earlier Basel rules each approach replaced:
 | CVA risk | BA-CVA, reduced or full; SA-CVA, delta and vega, with supervisory approval; the MAR50.9 alternative (100% of CCR capital) | Basel III (2011): standardized and advanced CVA charges |
 | Total | RWA = 12.5 × K<sub>market</sub> + 12.5 × K<sub>CVA</sub> | |
 
-The diagram is a method map: it does not describe what K-FRTB-SA implements.
+The diagram is a method map: it does not describe what K-FRTB-ASA implements.
 The earlier rules are drawn approach by approach as a simplification; the old
 and new charges are not equivalent. The CVA method names of Basel III (2011)
 were not re-read in the primary text ([Regulatory Sources](Regulatory-Sources)).
@@ -83,10 +84,10 @@ were not re-read in the primary text ([Regulatory Sources](Regulatory-Sources)).
 ### 🔁 Inside the standardized approach
 
 The standardized approach starts from risk measures produced upstream by the
-bank's valuation systems. K-FRTB-SA performs the regulatory aggregation; it
+bank's valuation systems. K-FRTB-ASA performs the regulatory aggregation; it
 does not price instruments.
 
-![Where FRTB-SA fits: the regulatory perimeter and supplied risk inputs feed the standardized approach, which applies the sensitivities-based method and the complementary charges and produces capital and RWA](https://raw.githubusercontent.com/danielep71/K-FRTB-SA/main/docs/assets/market-risk/FRTB_uses.png)
+![Where FRTB-SA fits: the regulatory perimeter and supplied risk inputs feed the standardized approach, which applies the sensitivities-based method and the complementary charges and produces capital and RWA](https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/main/docs/assets/market-risk/FRTB_uses.png)
 
 ---
 
@@ -100,7 +101,7 @@ K_FRTB-SA = K_SBM + K_DRC + K_RRAO
 RWA       = 12.5 x K_FRTB-SA                                         (MAR20.1)
 ```
 
-![FRTB-SA aggregation: SBM, DRC and RRAO branches from inputs to their capital, added into the standardized capital requirement and converted to RWA at 12.5 times capital](https://raw.githubusercontent.com/danielep71/K-FRTB-SA/main/docs/assets/market-risk/FRTB_aggregation.png)
+![FRTB-SA aggregation: SBM, DRC and RRAO branches from inputs to their capital, added into the standardized capital requirement and converted to RWA at 12.5 times capital](https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/main/docs/assets/market-risk/FRTB_aggregation.png)
 
 | Component | What it captures | How it aggregates | Page |
 | --- | --- | --- | --- |
@@ -110,10 +111,10 @@ RWA       = 12.5 x K_FRTB-SA                                         (MAR20.1)
 
 ### 🎚️ Risk classes
 
-MAR21 has seven risk classes. K-FRTB-SA implements five and rejects the other
+MAR21 has seven risk classes. K-FRTB-ASA implements five and rejects the other
 two:
 
-| Risk class | Code | K-FRTB-SA |
+| Risk class | Code | K-FRTB-ASA |
 | --- | --- | --- |
 | General interest rate risk | `GIRR` | Implemented |
 | Credit spread risk, non-securitization | `CSR_NS` | Implemented |
@@ -161,4 +162,4 @@ a missing component is never silently counted as zero.
 
 - [Regulatory Sources](Regulatory-Sources) · [Regulatory Basis](Regulatory-Basis) · [Worked Examples](Worked-Examples) · [Home](Home)
 - Official texts: [MAR20](https://www.bis.org/committees/bcbs/basel-framework/standard/mar/20/inforce/2023-01-01/published/2020-03-27) · [MAR21](https://www.bis.org/basel_framework/chapter/MAR/21.htm?inforce=20230101&published=20200327) · [MAR22](https://www.bis.org/basel_framework/chapter/MAR/22.htm?inforce=20230101&published=20200327) · [MAR23](https://www.bis.org/committees/bcbs/basel-framework/standard/mar/23/inforce/2023-01-01/published/2020-03-27)
-- Repository: [methodology](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/methodology.md) · [market risk diagrams](https://github.com/danielep71/K-FRTB-SA/blob/main/docs/assets/market-risk/README.md)
+- Repository: [methodology](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/methodology.md) · [market risk diagrams](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/assets/market-risk/README.md)
