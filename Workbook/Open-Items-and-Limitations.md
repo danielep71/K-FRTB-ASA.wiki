@@ -76,7 +76,7 @@ release. Milestones carry no dates or release promises.
 | Step | Objective |
 | --- | --- |
 | ✅ Repository setup | Governance, protections, CI, issue management and the release procedure (closed 2026-10-18) |
-| 🧪 SA prototype | This prototype: Excel build and run documented, sample reconciliation, source round trip verified, limits stated |
+| 🧪 ASA prototype | This prototype: Excel build and run documented, sample reconciliation, source round trip verified, limits stated |
 | 📐 Regulatory baseline and certification scope | Exactly what will be certified: standard and version, any CRR profile, products, exclusions, interpretations; the meaning of certification, the target platform and the supported Excel environments |
 | ⚙️ Calculation engine completion | Every included requirement implemented with independently derived expected values |
 | 🗂️ Workbook and user workflow | Guided use, understandable errors, no stale results, handling of confidential data |
