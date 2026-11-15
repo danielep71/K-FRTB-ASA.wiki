@@ -33,12 +33,14 @@ Every sheet carries the same frame:
 
 | Element | Color | Meaning |
 | --- | --- | --- |
-| Input table header | Navy `1F3864` | You read or fill the table below |
+| Table header | Navy `1F3864` | The same on every sheet |
 | Input cell | Cream `FFF2CC` | Meant to be edited |
-| Output table header | Blue `2E75B6` | Rewritten on every run |
 | PASS / FAIL | Green `E2EFDA` / red `FFC7CE` | Regression results |
 
-The font is Aptos and gridlines are hidden. Tabs, frozen panes and hidden
+Every cell is Aptos and vertically centered, also after a run or
+**Clear outputs**, and gridlines are hidden. Input amounts show two decimals
+(`5.000.000,00`), and tenors and maturities in years one to three decimals
+(`0,5`, `10,0`). Tabs, frozen panes and hidden
 gridlines are saved in the XLSX, so they hold before any macro runs. Pages
 print A4 landscape, one page wide, with repeated heading rows. The palette is
 defined once, in `CORE_Config`.
@@ -69,6 +71,41 @@ defined once, in `CORE_Config`.
 
 The column layouts are on [Inputs](Inputs) and
 [Outputs and Log](Outputs-and-Log).
+
+---
+
+## 📸 Screenshots
+
+Every sheet in desktop Excel after a run of the sample portfolio, taken by the
+unattended check of November 15, 2026 on `308cbc6`
+([record](https://github.com/danielep71/K-FRTB-ASA/blob/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/evidence/2026-11-15-excel-check-308cbc6.md)).
+Each shows at most the first 60 rows and 26 columns; click one for the full
+picture.
+
+| | |
+| --- | --- |
+| **`README`** | **`Control`** |
+| <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-readme.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-readme.png" alt="README sheet in Excel" width="400"></a> | <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-control.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-control.png" alt="Control sheet in Excel" width="400"></a> |
+| **`Results`** | **`In_Delta`** |
+| <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-results.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-results.png" alt="Results sheet in Excel" width="400"></a> | <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-in-delta.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-in-delta.png" alt="In_Delta sheet in Excel" width="400"></a> |
+| **`In_Vega`** | **`In_Curvature`** |
+| <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-in-vega.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-in-vega.png" alt="In_Vega sheet in Excel" width="400"></a> | <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-in-curvature.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-in-curvature.png" alt="In_Curvature sheet in Excel" width="400"></a> |
+| **`In_DRC`** | **`In_RRAO`** |
+| <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-in-drc.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-in-drc.png" alt="In_DRC sheet in Excel" width="400"></a> | <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-in-rrao.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-in-rrao.png" alt="In_RRAO sheet in Excel" width="400"></a> |
+| **`Out_Summary`** | **`Out_RiskClass`** |
+| <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-out-summary.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-out-summary.png" alt="Out_Summary sheet in Excel" width="400"></a> | <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-out-riskclass.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-out-riskclass.png" alt="Out_RiskClass sheet in Excel" width="400"></a> |
+| **`Out_Buckets`** | **`Out_DRC`** |
+| <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-out-buckets.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-out-buckets.png" alt="Out_Buckets sheet in Excel" width="400"></a> | <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-out-drc.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-out-drc.png" alt="Out_DRC sheet in Excel" width="400"></a> |
+| **`Log`** | **`P_General`** |
+| <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-log.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-log.png" alt="Log sheet in Excel" width="400"></a> | <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-general.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-general.png" alt="P_General sheet in Excel" width="400"></a> |
+| **`P_GIRR`** | **`P_CSR`** |
+| <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-girr.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-girr.png" alt="P_GIRR sheet in Excel" width="400"></a> | <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-csr.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-csr.png" alt="P_CSR sheet in Excel" width="400"></a> |
+| **`P_EQ`** | **`P_COM`** |
+| <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-eq.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-eq.png" alt="P_EQ sheet in Excel" width="400"></a> | <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-com.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-com.png" alt="P_COM sheet in Excel" width="400"></a> |
+| **`P_FX`** | **`P_DRC`** |
+| <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-fx.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-fx.png" alt="P_FX sheet in Excel" width="400"></a> | <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-drc.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-drc.png" alt="P_DRC sheet in Excel" width="400"></a> |
+| **`P_RRAO`** | **`Test_Expected`** |
+| <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-rrao.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-p-rrao.png" alt="P_RRAO sheet in Excel" width="400"></a> | <a href="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-test-expected.png"><img src="https://raw.githubusercontent.com/danielep71/K-FRTB-ASA/7b92803f96b56a92b7eca328fe09b0f450debe43/docs/assets/screenshots/check-308cbc6-test-expected.png" alt="Test_Expected sheet in Excel" width="400"></a> |
 
 ---
 
