@@ -20,7 +20,7 @@ the work goes next. The issue tracker is authoritative for current progress.
 
 | Area | Limitation |
 | --- | --- |
-| Excel | First build, compile, regression and round trips recorded at `323260b` on one Windows/Excel host ([Excel record](https://github.com/danielep71/K-FRTB-ASA/blob/4a3b97412e7a3b7f4c80b736d239a88377f851d5/docs/evidence/2026-10-31-excel-run-323260b.md)); synchronization and other manual cases remain open (#28/#72/#85/#206) |
+| Excel | Build, compile, regression, round trips, acceptance and synchronization checks recorded on one Windows/Excel host, last on `308cbc6` with 24 of 24 ([Excel check](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/evidence/2026-11-15-excel-check-308cbc6.md)); other Excel versions, regional settings and printing are untested |
 | Release | No published release, workbook download or user manual: build the workbook from source |
 | Risk classes | CSR securitization (non-CTP and CTP) not implemented; rows are rejected |
 | DRC | Securitizations and the correlation trading portfolio not implemented |
@@ -52,18 +52,16 @@ Details on [Regulatory Basis](Regulatory-Basis#-interpretations-still-open).
 
 ---
 
-## 🧾 Open prototype work
+## 🧾 Prototype closeout
 
-| Issue | Item |
-| --- | --- |
-| [#20](https://github.com/danielep71/K-FRTB-ASA/issues/20) | The Excel VBA workbook prototype |
-| [#28](https://github.com/danielep71/K-FRTB-ASA/issues/28) | Excel host build, compile, execution and evidence, on a frozen `release/v0.3.0` candidate |
-| [#30](https://github.com/danielep71/K-FRTB-ASA/issues/30) | The Excel round trip of the template and modules |
-| [#32](https://github.com/danielep71/K-FRTB-ASA/issues/32) | Prototype evaluation and evidence closeout |
-| [#29](https://github.com/danielep71/K-FRTB-ASA/issues/29) | The interpretations above: decided and implemented; closed on October 31, 2026 |
+The ASA prototype milestone closed on November 16, 2026
+([#32](https://github.com/danielep71/K-FRTB-ASA/issues/32)). The
+[closeout record](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/evidence/2026-11-16-prototype-closeout.md)
+binds the Excel evidence to main, reconciles the milestone's issues and
+states the limits above. The long-term platform is decided in the next
+milestone, Regulatory baseline and certification scope.
 
-The states of these issues change; the
-[issue list](https://github.com/danielep71/K-FRTB-ASA/issues) is current.
+The [issue list](https://github.com/danielep71/K-FRTB-ASA/issues) is current.
 
 ---
 
@@ -76,7 +74,7 @@ release. Milestones carry no dates or release promises.
 | Step | Objective |
 | --- | --- |
 | ✅ Repository setup | Governance, protections, CI, issue management and the release procedure (closed 2026-10-18) |
-| 🧪 ASA prototype | This prototype: Excel build and run documented, sample reconciliation, source round trip verified, limits stated |
+| 🧪 ASA prototype | This prototype: Excel build and run documented, sample reconciliation, source round trip verified, limits stated (closed 2026-11-16) |
 | 📐 Regulatory baseline and certification scope | Exactly what will be certified: standard and version, any CRR profile, products, exclusions, interpretations; the meaning of certification, the target platform and the supported Excel environments |
 | ⚙️ Calculation engine completion | Every included requirement implemented with independently derived expected values |
 | 🗂️ Workbook and user workflow | Guided use, understandable errors, no stale results, handling of confidential data |

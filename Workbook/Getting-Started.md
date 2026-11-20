@@ -37,7 +37,7 @@ The workbook needs no add-in, COM component, DLL or extra VBA reference.
 
 ## 1️⃣ Clone and check
 
-Prototype work integrates on `release/v0.2.0`; `main` is the stable default
+Work integrates on `release/v0.3.0`; `main` is the stable default
 ([governance](https://github.com/danielep71/K-FRTB-ASA/blob/main/docs/GOVERNANCE.md)).
 
 ```sh
