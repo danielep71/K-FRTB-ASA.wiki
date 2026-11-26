@@ -94,7 +94,7 @@ on `Out_Summary`, `Out_RiskClass`, `Out_Buckets`, `Out_DRC` and `Log`;
 **Run regression test** on `Test_Expected`. Load sample data and Reset
 parameters have no button, because each overwrites what you typed.
 
-A workbook built with `-Ribbon` also has an **FRTB-SA** tab with **Run FRTB-SA**,
+A workbook built with `-Ribbon` also has an **FRTB-ASA** tab with **Run FRTB-SA**,
 **Clear outputs**, **Run regression test** and a switch for the bar. It is
 optional: the sheet buttons stay, so the workbook works where a policy removes
 custom ribbon tabs. See [the repository guide](https://github.com/danielep71/K-FRTB-ASA/blob/b5dd14c5d5e4d5406cd16cbde7ac88a38fa3b01c/docs/workbook-guide.md#-navigation) and
