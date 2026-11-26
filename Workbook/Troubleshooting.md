@@ -52,6 +52,9 @@ its run note. Read `Log` before the figures:
 | A DRC obligor has a worse rating than expected | Its positions differ in credit quality; the worst applies, with a warning | Make the positions of an obligor consistent |
 | Curvature rows rejected for `RefReportingCcy` | The flag holds an alias such as `YES`, `Y` or `1`, which #176 (milestone 3 branch) no longer accepts; or the workbook predates #144 and its comments sit in the new flag column | Enter `TRUE`, `FALSE` or leave it blank; for an old workbook, insert the column or rebuild it ([Inputs](Inputs#-in_curvature)) |
 | Regression test shows FAIL | The inputs, parameters or settings differ from the sample | Run `LoadSampleData`, `ResetParameters`, then **Run FRTB-SA** and the test |
+| A cell does not accept typing | The sheet is protected and the cell is not cream | Only the cream cells are inputs; to change another, use **Review → Unprotect Sheet** (no password) ([Workbook Guide](Workbook-Guide#-protection)) |
+| A command stops and names a sheet | You protected that sheet or the workbook with a password of your own | Remove the password and run again |
+| A key in a parameter table is red | It repeats a key above it, which the run ignores with a warning | Remove or rename the repeated key |
 
 ---
 

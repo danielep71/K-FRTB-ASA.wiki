@@ -185,7 +185,15 @@ The values are on [Risk Classes and Parameters](Risk-Classes-and-Parameters).
   data before the next tag, stops the run. Blank separator rows between
   tables are fine.
 - In a key/value table, a key listed twice keeps its first value; the
-  duplicate is a warning.
+  duplicate is a warning, and the repeated key turns red where it is typed or
+  pasted (the keys are locked on a protected sheet, so unprotect the sheet
+  first).
+- The template checks what you type: drop-downs for the switches, the risk
+  class, the sub-types and the DRC and RRAO keys, and numbers only in the
+  numeric cells. A pasted value bypasses a rule, and the run rejects the same
+  rows whatever the rules say ([Workbook Guide](Workbook-Guide#-data-validation-and-repeated-keys)).
+- Only the cream cells accept typing on a protected sheet; the headers and the
+  `[TAG]` headings are locked ([Protection](Workbook-Guide#-protection)).
 - `Log` names the sheet, the table, the data row and the column, or the list.
 - `ResetParameters` rewrites every `P_*` sheet with the defaults.
 

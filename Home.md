@@ -41,7 +41,11 @@ synthetic sample portfolio and on a variant with all discretions and invalid
 rows. The first desktop Excel run, on October 31, 2026, covers candidate
 `323260bb38116cd64c616e7acd73af7d8bdc9482` on `release/v0.3.0`: builds,
 compiles, 52 regression items and both round trips passed on one Windows
-host, as recorded in the [Excel record](https://github.com/danielep71/K-FRTB-ASA/blob/4a3b97412e7a3b7f4c80b736d239a88377f851d5/docs/evidence/2026-10-31-excel-run-323260b.md). Further manual checks remain
+host, as recorded in the [Excel record](https://github.com/danielep71/K-FRTB-ASA/blob/4a3b97412e7a3b7f4c80b736d239a88377f851d5/docs/evidence/2026-10-31-excel-run-323260b.md).
+A later full run of the unattended check, on November 26, 2026 on `6777292`,
+passed all 28 checks
+([record](https://github.com/danielep71/K-FRTB-ASA/blob/b5dd14c5d5e4d5406cd16cbde7ac88a38fa3b01c/docs/evidence/2026-11-26-excel-check-6777292.md)).
+Further manual checks remain
 under #28, #72, #85 and #206. No result is validated for regulatory use. See
 [Open Items and Limitations](Open-Items-and-Limitations).
 
@@ -77,7 +81,7 @@ How to build, run and check the workbook, and how the repository is organized.
 | Page | What it covers |
 | --- | --- |
 | 🚀 [Getting Started](Getting-Started) | Clone, checks, building the workbook in Excel, the first run, updating the VBA |
-| 🗺️ [Workbook Guide](Workbook-Guide) | The 22 sheets, their roles, buttons and conventions |
+| 🗺️ [Workbook Guide](Workbook-Guide) | The 23 sheets, their roles, the navigation bar, the protection, buttons and conventions |
 | 📥 [Inputs](Inputs) | Control settings, the five input sheets column by column, the parameter sheets and the input rules |
 | 📤 [Outputs and Log](Outputs-and-Log) | Results, Out_Summary, Out_RiskClass, Out_Buckets, Out_DRC and the Log messages |
 | ⚙️ [How It Works](How-It-Works) | The run flow, the modules, the template and the source of truth |

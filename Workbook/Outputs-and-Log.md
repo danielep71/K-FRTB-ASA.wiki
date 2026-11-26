@@ -120,7 +120,13 @@ See [Default Risk Charge](Default-Risk-Charge).
 
 ## 📋 Log
 
-Every run writes `Level`, `Source` and `Message` rows:
+Every run writes rows with five columns: `Level`, `Source`, `Message`, `Row` and
+`Reference`. `ERROR` is red and `WARN` amber in the `Level` column. For a
+rejected input row, `Row` is its sheet row and `Reference` its `ID`, left blank
+when the row has none; for a finding about an obligor, `Reference` is the
+obligor; for a key that a parameter table repeats, it is the key. The messages
+and the `Source` text are unchanged, so a filter on them keeps working. The rows
+are:
 
 - `INFO` lines open and close the run (`K-FRTB-ASA 0.2.0-prototype started`,
   `Finished with n error(s) and m warning(s)`);

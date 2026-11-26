@@ -109,8 +109,13 @@ compare them with the reference.
 
 `Test_Expected` holds 52 items: the three SBM scenario totals, the SBM, the
 DRC, the RRAO and the total, and the 45 risk class × component × scenario
-charges. **Run regression test** compares the last run with them and writes
-the actual value, the absolute difference and PASS or FAIL per item.
+charges. Each item also has its area (SBM, DRC or RRAO and the risk class), a
+description, its source (a MAR paragraph, a hand calculation or the independent
+reference) and the status of that source, generated with the expected values by
+`tools/update_expected.py`, so a new item cannot lack a row. **Run regression
+test** compares the last run with them and writes the actual value, the absolute
+difference and PASS or FAIL per item. Agreement with the reference does not
+prove the reading of the regulation.
 
 It is meaningful only with the sample data and the default parameters and
 settings: run `LoadSampleData`, `ResetParameters` and **Run FRTB-SA** first.

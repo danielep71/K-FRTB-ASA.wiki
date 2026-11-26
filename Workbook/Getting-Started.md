@@ -105,11 +105,17 @@ The workbook ships with the synthetic [sample portfolio](Worked-Examples#-the-sa
 1. Open the workbook and click **Enable Content**. If Excel shows that
    macros are blocked, close the file, open its **Properties**, tick
    **Unblock** and reopen it.
-2. On **Control**, click **Run FRTB-SA**. A message shows the total capital
-   and the number of errors and warnings; Results, the `Out_*` sheets and Log
-   are rewritten.
+2. The workbook opens on `Home`, which says what it does and lists every sheet;
+   the bar in column A of every sheet links to them. On **Control**, click
+   **Run FRTB-SA**. A message shows the total capital and the number of errors
+   and warnings; Results, the `Out_*` sheets and Log are rewritten.
 3. Click **Run regression test**. `Test_Expected` compares 52 results with
-   the values of the independent reference and shows PASS or FAIL per item.
+   the values of the independent reference and shows PASS or FAIL per item,
+   with the area, description and source of each.
+
+The sheets and the workbook structure are protected **without a password**; only
+the cream cells accept typing. To change something else, use **Review →
+Unprotect Sheet** (see [Workbook Guide](Workbook-Guide#-protection)).
 
 With the defaults, the total capital requirement is **3,877,793** (see
 [Worked Examples](Worked-Examples#-the-totals)).
